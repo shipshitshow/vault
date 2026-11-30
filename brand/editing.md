@@ -104,6 +104,8 @@ Built from the template in `~/content/brands/shipshitshow/_assets/outro/` (`src/
 
 Sidecar SRT from the final timeline. Fix grammar, spelling and ASR names even where it no longer matches the voice word for word. Verify sync by re-transcribing the final audio; sample five words per piece, with the offset under 0.1 s. A coloured word must not change a claim's meaning.
 
+**Full stops (owner, 19 Nov 2026).** Omit sentence-ending full stops and ellipses from visible captions. Preserve dots within filenames and model numbers, such as `CLAUDE.md` and `4.6`.
+
 ## Shorts (9:16, 1080x1920)
 
 The layout below is what the approved 261111 Short 01 v2 does (12 Nov). It replaces the 5 Nov "speaker fills the frame" layout.
