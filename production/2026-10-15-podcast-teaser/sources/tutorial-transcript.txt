@@ -1,0 +1,69 @@
+YouTube transcript
+Video ID: naFffZo06VY
+Language: en
+Captions: auto-generated
+
+[0:00] The problem usually when you are making
+[0:02] AI videos is that you can try to do a
+[0:05] lot of things, but if you don't do them
+[0:06] right, it will look like AI and it will
+[0:09] look like slop. And there is a really
+[0:11] nice way to do things that are not slop.
+[0:14] And I'm going to show you what I'm doing
+[0:16] right now. Of course, you can use other
+[0:18] services and you can use
+[0:20] this thing in other thing.
+[0:22] So, the first thing I do, I have the
+[0:23] clip. Um for example, in my clip, I'm
+[0:26] just holding a ball, as you can see.
+[0:30] Then, I just put it on Premiere. If you
+[0:32] need you have some other software and I
+[0:34] cut it through the times that I need.
+[0:36] Let's say it's 5 seconds.
+[0:39] And then I
+[0:41] go to some random frame
+[0:43] and I
+[0:44] go to this frame specifically and I
+[0:46] click to make a picture out of this
+[0:48] frame.
+[0:49] Then,
+[0:51] I go to Chat GPT
+[0:53] um and I put maximum effort.
+[0:56] And I put there, "Take this picture and
+[0:59] change the ball into a glowy brain.
+[1:03] And keep all the facial structure of me.
+[1:07] Don't like modify anything there."
+[1:10] Once this is done and I have both of
+[1:12] them,
+[1:14] now it's not like I'm just like sending
+[1:16] the brain. I'm basically sending
+[1:19] everything, right? I'm also sending
+[1:23] the entire background. So, it works much
+[1:25] better with reference. Now, I haven't
+[1:27] found many models that can do this. I'm
+[1:29] using Seidance 2.5 from TikTok.
+[1:33] So, the way that I did it is I use
+[1:36] EvoLink
+[1:37] because they are very, very cheap. But,
+[1:39] I haven't found a way to do it with
+[1:41] agents with them, only with the API. So,
+[1:43] you can literally tell
+[1:44] your agent to go to EvoLink and create a
+[1:47] skill for you. This is what I did.
+[1:50] Then, I just take the video I I'm
+[1:52] opening Cloud Code and I say, "Okay,
+[1:54] this This video.
+[1:56] This is my picture.
+[1:58] Use C-Dance 2.5 Omni reference on 180p
+[2:05] and change the ball to be my brain.
+[2:09] This works amazingly. It's not missing
+[2:12] any part of detail from my face. I can
+[2:14] show you the before video and the after
+[2:16] video. It looks exactly the same. This
+[2:19] remove total slop from your video. Every
+[2:22] AI video that you do like that
+[2:25] will be like people will ask, "How come
+[2:27] you did it like that? I've never seen
+[2:29] something like this."
+[2:30] I hope this is helpful for you
+[2:32] and thank you for watching.

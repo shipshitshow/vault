@@ -1,0 +1,1361 @@
+YouTube transcript
+Video ID: M1EEEl4M6-4
+Language: en
+Captions: auto-generated
+
+[0:33] And we are live again on the Ship Show.
+[0:35] Welcome everyone. Welcome back Mitchell.
+[0:38] What's up?
+[0:38] >> Yes, good to be back.
+[0:40] >> Yes, I I love our little rendezvous.
+[0:44] >> Yes.
+[0:45] >> Every [laughter] week.
+[0:45] >> It still feels like every week that we
+[0:48] see each other here again,
+[0:50] so much has happened in
+[0:52] >> And so much had has happened like since
+[0:55] yesterday.
+[0:56] >> Yes.
+[0:57] >> [laughter]
+[0:58] >> That we really need to talk about it.
+[1:00] But I mean it's good because on
+[1:02] if they're doing something on Monday,
+[1:03] then we can be one of the first to talk
+[1:05] about it and share something and blah
+[1:06] blah blah. So that's good.
+[1:09] >> So we are here on Tuesday just for the
+[1:11] special Monday news.
+[1:12] >> Exactly.
+[1:13] But yeah, like what did you do this
+[1:16] week? Like how was your week in the AI
+[1:19] world?
+[1:20] >> Well, I flipped my my main coding agents
+[1:23] again.
+[1:23] >> Mhm.
+[1:24] >> Because before I had my automation still
+[1:27] on Grok and on Codex.
+[1:30] On on Astra.
+[1:31] >> Mhm.
+[1:32] >> And I flipped back to the main one to
+[1:34] Opus 5.5.
+[1:35] >> Yeah, it's good.
+[1:35] >> Just to do everything.
+[1:37] >> Like bro, like for the first time since
+[1:40] I have the subscription, I have a Grok
+[1:43] subscription weekly. I didn't touch it.
+[1:47] >> Yeah.
+[1:48] >> Like
+[1:49] nothing. And but we have so many like
+[1:51] reset coming from OpenAI. That's that's
+[1:54] cool. So I'm also like we are Tuesday
+[1:57] and I have two subscriptions at 100%
+[1:59] weekly.
+[2:01] >> That's weird, right? Normally we would
+[2:03] say you're doing something wrong.
+[2:04] >> Exactly. And yeah, and okay, so yeah,
+[2:07] same thing. I switched to connect to
+[2:09] connect to Claude
+[2:11] because Opus and Sony are really really
+[2:13] good models now.
+[2:14] >> But you know what is weird? I was
+[2:16] testing so so Opus 5.5 was doing the
+[2:19] entire coding.
+[2:21] And then I was going to test which one
+[2:23] is better to review, Grok 4.7
+[2:26] or
+[2:27] Code XL.
+[2:28] >> [snorts]
+[2:29] >> And I asked them both
+[2:31] and like Grok was still so much faster
+[2:33] and it found less bugs. So I thought,
+[2:36] okay, let's do Grok first.
+[2:38] I had Opus fix everything from Grok.
+[2:41] Then I had Code XL recheck all the bugs
+[2:44] and it said everything was fixed.
+[2:48] So that's really weird. It found more
+[2:50] issues, but after all the fixes from
+[2:52] Grok, it says everything was okay. And
+[2:54] it took like triple the amount of time
+[2:56] to find everything.
+[2:58] >> Yeah, that's
+[3:00] Yeah, I mean
+[3:02] it's it's happening to me sometimes too
+[3:04] where
+[3:05] um
+[3:08] you yeah, you do something and it's
+[3:10] supposed to work in a way and then yeah,
+[3:14] the agent will say, "Okay, it is done."
+[3:16] And then you you look at the pull
+[3:18] request because why not?
+[3:21] >> Yeah.
+[3:21] >> And it's not like So there is so many
+[3:24] things that I don't even look at it
+[3:26] anymore and 100% like it sleeps like
+[3:30] between all of the pull requests shipped
+[3:32] and
+[3:33] >> Yeah. And the most annoying thing is
+[3:36] >> [clears throat]
+[3:36] >> I never set it up, but they have no idea
+[3:38] this parking mode. So every time that
+[3:40] you code something
+[3:42] it just decides that some of the
+[3:44] features that you talked about and said
+[3:45] need to be built, he parked them to do
+[3:48] for later.
+[3:50] >> Wait, what? Where is it?
+[3:52] >> Yeah, is doing it.
+[3:54] >> It parked features?
+[3:55] >> Yeah, yeah. So, I said, "Okay, you have
+[3:57] to build this, this, and this, and
+[3:58] eventually we also have to do a
+[4:00] double-check here, and as a secondary do
+[4:03] this, this, and this." And then all the
+[4:05] secondaries he parked them, and he says,
+[4:08] "I'm ready. I'm done." And I check
+[4:10] everything, and I say, "I'm uh missing
+[4:12] functions." And he says, "Oh, yeah, I
+[4:13] parked them for later. They were not a
+[4:16] priority, so I didn't build them in
+[4:18] yet." But if you don't check your code,
+[4:21] you are missing features while you think
+[4:23] that they are in it.
+[4:25] >> Yeah.
+[4:26] Uh yeah, that happens to me this week,
+[4:28] too. Like, I prompt something, and I
+[4:30] say, "Okay, it's probably done." I
+[4:31] didn't check it, and then I prompt it
+[4:33] again like couple of days after, "Where
+[4:35] is the commit?" They say, "Oh, yeah, we
+[4:37] didn't do it." Oh, yeah, okay, that's
+[4:40] new.
+[4:41] >> And normally you would expect if I ask
+[4:43] him to do everything, he does
+[4:44] everything, but he doesn't.
+[4:46] >> Yeah. I mean, they are way more capable
+[4:49] of doing something like first try, but
+[4:51] yeah. Like, there is some of those
+[4:54] shenanigan from the models that uh yeah.
+[4:57] >> Yeah, but it tells you always everything
+[4:59] it does, so you actually need to read
+[5:02] the feedback that it gives you.
+[5:03] >> You need to read
+[5:06] And then if you have a GitHub attached
+[5:09] to it, then you have the PRD, and it
+[5:12] should check it, right?
+[5:14] Because you have criterias to set it as
+[5:17] done. So, if you have everything as
+[5:19] document
+[5:21] on GitHub as a pull like a PRD like an
+[5:24] issue, then it should do it, right?
+[5:27] >> Yeah, but not all of my projects are so
+[5:30] big that I have everything completely
+[5:32] documented in GitHub.
+[5:34] >> Yeah, okay.
+[5:35] Yeah.
+[5:37] Because like for
+[5:38] for example, like the task he didn't do,
+[5:40] it was the to animate the icons on who
+[5:44] like just Uh, for linear icons, you can
+[5:47] use the pack and on hover it will change
+[5:50] some stuff. So, it's nice UI.
+[5:52] >> Yeah.
+[5:53] >> I saw that on Twitter and then I said,
+[5:56] "Oh, yeah, that's cool. Let's try it."
+[5:57] >> Let's do that.
+[5:58] >> Yeah, but I I think it was not
+[6:01] um
+[6:02] a GitHub issue. So, maybe that's why.
+[6:05] And then I And then Oh, yeah, also I
+[6:07] have an orchestrator now.
+[6:09] >> Mhm.
+[6:10] >> So, I have an orchestrator session and
+[6:12] it probably archived the session because
+[6:14] it was I
+[6:16] ideal ideal ideally
+[6:19] How do you How do you say this word?
+[6:21] >> It was best scenario.
+[6:23] >> Uh No, it was like a standby. So, then
+[6:26] it archived the session and I missed it.
+[6:29] Like I think he archived Yeah, I think
+[6:31] that's what happened. But, yeah,
+[6:32] whatever. It's
+[6:33] crazy.
+[6:34] >> But, I think you also tested Muse,
+[6:36] right?
+[6:36] >> Yes, sir. Because that's
+[6:39] Yeah, that's going to be the topic of
+[6:41] the video that we going to have to edit
+[6:42] with AI after this.
+[6:43] >> Yes. So, this this was fluent, eh? It
+[6:46] was like like we actually were supposed
+[6:48] to do it this way.
+[6:49] >> Yes. And
+[6:51] okay, yeah. So, Mark Zuckerberg
+[6:54] announced Muse yesterday.
+[6:57] And
+[6:59] the benchmark
+[7:01] are really good.
+[7:03] And we are going to see if they are
+[7:05] true.
+[7:06] >> Yeah.
+[7:07] >> Uh, tech but
+[7:08] >> It's easy to optimize it for just that
+[7:11] test to make the benchmark as perfect as
+[7:12] possible.
+[7:13] >> Yeah.
+[7:15] Uh, so Muse wonderful
+[7:18] uh, 59 and Faber 5.1 49.9
+[7:23] and Opus 5.5 at 55.
+[7:28] So, yeah, like Opus 5.5 is really really
+[7:30] good. Uh, can't wait for the Faber 5.1.
+[7:33] Because so, basically they are beating
+[7:35] up Okay, the latest generation. So, Meta
+[7:38] would be frontier here.
+[7:41] Which is interesting.
+[7:42] Uh, yeah, personal superintelligence
+[7:44] index. Avela Labs, that's for yeah,
+[7:46] legal agent work.
+[7:48] That's pretty cool.
+[7:50] Um
+[7:51] and the one we want is terminal bench
+[7:54] four. Okay, so
+[7:58] uh Opus is still better.
+[8:00] >> still king.
+[8:01] >> Yeah.
+[8:02] Uh deep sweep
+[8:03] um it's better, but yeah. Long horizon
+[8:07] coding, yeah, for big session and stuff,
+[8:09] yeah. I don't know. Um
+[8:11] >> How many people are doing like these
+[8:14] really long coding sessions?
+[8:16] >> Like like how do you not monitor
+[8:18] something without an output with during
+[8:21] 13 hours? Like bro, split the task.
+[8:24] >> Yeah. Yeah, yeah, exactly. Imagine
+[8:27] having a bug in it and I need to search
+[8:28] that in in 13 hours of AI work. That's
+[8:31] like 3 months of normal human work.
+[8:33] >> exactly. Like I don't know I don't know
+[8:36] if it's like a super deep mathematical
+[8:39] research stuff that but even even that,
+[8:42] like split it up.
+[8:44] >> Yes.
+[8:44] >> Like yeah, yeah.
+[8:46] Uh I SWE marathon, ultra long horizon
+[8:49] engineering. Okay, fine enough. So, they
+[8:51] have the long one and they have the
+[8:53] ultra long one. Let's go.
+[8:56] And program bench from scratch
+[8:57] programming, 70 and artificial
+[9:00] intelligence index, 56 and 5.5 is still
+[9:03] at 58.
+[9:05] Um cool.
+[9:08] Tech path. So, yeah, interesting news
+[9:10] you want on your family of frontier
+[9:12] model with state-of-the-art for personal
+[9:14] and professional agency work.
+[9:16] It's been just over a year since we
+[9:19] started a meta superintelligence lab.
+[9:22] New Spark was our first family of model
+[9:24] and uh now Muse Wonder is a much larger
+[9:27] and more advanced class of model that
+[9:29] bring us uh to the frontier.
+[9:31] We released two models today.
+[9:34] Muse Wonder and Muse Full for the full
+[9:37] version of the model aka Fable and
+[9:39] Office 5 basically.
+[9:42] Uh you can use a model to power your
+[9:44] Muse by sub- uh subscribing today. I try
+[9:47] we can still access Muse. It's you can
+[9:50] subscribe to the subscription
+[9:52] um
+[9:54] to um
+[9:56] to use Muse card
+[9:58] >> Mhm.
+[9:58] >> on the terminal but you can't use Muse
+[10:01] the aka Grok bot but from Meta
+[10:05] in Europe still.
+[10:07] Uh
+[10:08] yeah, Muse Wonda is also through uh
+[10:10] available through Muse card in the Meta
+[10:12] model API and rolling out in product
+[10:14] soon.
+[10:16] Cool. Uh measure lip guess I need a
+[10:18] subscription now. That's what I've done.
+[10:20] Uh I took the 20 bucks one.
+[10:22] You can't do anything with a 20 euro
+[10:26] subscription like
+[10:29] I did one prompt to audit my code base.
+[10:32] >> And he took your money.
+[10:33] >> Yeah, like
+[10:34] >> [laughter]
+[10:35] >> like the 5 hours limit went to half
+[10:40] and 30% on
+[10:43] on the weekly ones. So, yeah.
+[10:45] >> Yeah.
+[10:45] >> It was nice to do what nice to do one
+[10:48] test.
+[10:48] >> Yeah, exactly.
+[10:50] Uh just just to tell me that my code
+[10:52] base is nice.
+[10:54] Uh okay, so that's cool.
+[10:57] Uh yeah, open AI okay, whatever
+[10:59] whatever. Where are the weight mark?
+[11:02] >> [laughter]
+[11:03] >> Oh yeah, also yeah, we passing the
+[11:04] frontier, right?
+[11:06] And then uh yeah,
+[11:07] there is also that. But okay, so that
+[11:10] was the announcement.
+[11:12] >> Mhm.
+[11:12] >> Uh that was
+[11:14] uh
+[11:14] artificial intelligence Meta's released
+[11:17] Muse Wonda and Muse Wonda Muse Wonda
+[11:21] full achieving artificial intelligence
+[11:22] uh uh
+[11:23] uh 52 and 56 at max resuming efforts.
+[11:27] Uh each material gain over Muse Spark
+[11:30] like the one we used for free from open
+[11:32] code, right?
+[11:34] Uh
+[11:35] >> [clears throat]
+[11:35] >> at 48
+[11:37] with a release gap of only 6 weeks.
+[11:39] That's pretty cool.
+[11:40] Uh key takeaway, both models exhibit
+[11:42] material jump in overall intelligence
+[11:44] index.
+[11:46] Uh place the top three of the
+[11:51] places in the top three on six of the 10
+[11:53] intelligence index evaluation. Jeez,
+[11:56] that's weird, right?
+[11:57] >> So, you're not in the top three and I
+[11:59] assume the other six
+[12:00] >> We are in the top three.
+[12:01] >> [laughter]
+[12:02] >> Uh top three on six of the 10
+[12:05] intelligence index evaluation. Jesus,
+[12:07] what a sentence.
+[12:08] >> Yeah.
+[12:09] I'm not the best, but I'm the best of
+[12:11] the losers.
+[12:12] >> Yeah, exactly.
+[12:13] >> [laughter]
+[12:16] >> Sorry. I
+[12:17] >> And I still think that Muse one and
+[12:18] wonderful. I don't like Disney names.
+[12:22] >> Yeah, I mean like the Muse one, yeah,
+[12:24] it's pretty it's pretty cool.
+[12:25] >> read mouse all the time. Muse wonderful.
+[12:28] >> [laughter]
+[12:30] >> Uh I am Muse wonderful wonderful. Ah,
+[12:33] yeah, okay, I see it now.
+[12:35] Uh places on top three, okay, whatever.
+[12:38] Um and it's particularly strong in
+[12:39] authentic knowledge work and scientific
+[12:41] reasoning.
+[12:43] Both models use fewer output token than
+[12:46] Muse but that's pretty cool. So, yeah.
+[12:48] >> output is expensive compared to input.
+[12:51] >> And and and you gain like 10 point of
+[12:53] intelligence. Clearly, there is like so
+[12:56] much gap between
+[12:58] like
+[12:59] um
+[13:00] for example, Opus uh
+[13:03] 5.4 No, what did we had before? 5.5?
+[13:06] We got up No, we went from Opus 5 to 5
+[13:09] 5.5, right?
+[13:10] >> Mhm.
+[13:10] >> Um
+[13:11] >> Yes.
+[13:12] >> Yeah.
+[13:13] >> know. We have so many models.
+[13:15] >> But like the fact that it's way cheaper
+[13:18] for the same compute usage,
+[13:21] thanks, right? Like thank you for that.
+[13:25] Um so, yeah, that's that's those point
+[13:28] are really important, I think.
+[13:33] >> All right. But still,
+[13:34] it's
+[13:36] Having fewer output tokens is good
+[13:39] because those are expensive, and you
+[13:41] can't control what it gives an output.
+[13:44] >> Yeah, true. Yeah, I'm all Hmm, can you
+[13:47] can you?
+[13:48] >> No, you can't because you give an input
+[13:50] and it does something and it gives you a
+[13:51] up All you need to say I want the output
+[13:54] in this this and this way, but
+[13:57] >> I don't think it Yeah, that would be a
+[14:00] nice experiment. Can we limit the output
+[14:03] token?
+[14:03] >> Yeah, say it has to be in JSON, and you
+[14:05] can only use Boolean, and don't put in
+[14:08] my entire question, just put in Q1 as
+[14:11] question one, Q2 as question two, just
+[14:13] to make the output smaller. I don't know
+[14:14] if that works, but
+[14:15] >> Oh, yeah, that's right.
+[14:17] >> save you a lot of money.
+[14:18] >> True. But so, maybe it's not possible.
+[14:21] >> Yeah.
+[14:21] >> [snorts]
+[14:22] >> Um, both model can significantly coding
+[14:25] agent coding agent performance. Okay,
+[14:27] thank you. Uh, other detail for the two
+[14:29] new models, context window 1 million
+[14:31] each. I don't
+[14:33] like
+[14:35] I have worse result with like bigger
+[14:37] context than smallest like a smaller
+[14:40] 256.
+[14:41] >> Yeah, most of time it's also more
+[14:43] expensive because above the 200k, they
+[14:46] charge you more.
+[14:47] >> Yeah.
+[14:48] No, no, exactly. So, yeah,
+[14:51] Claude has that, right?
+[14:53] >> Yeah, yeah, and And Grok as well, I
+[14:54] think.
+[14:55] >> Yeah, correct. Yeah.
+[14:56] >> So, I think they have the 1 million, but
+[14:59] if your input is below 100 or 200k, you
+[15:02] get like half the price and the prices
+[15:04] they promote, but if you go over, they
+[15:06] double the price.
+[15:07] >> Yeah, it's
+[15:08] >> And you have to search in the small
+[15:10] letters again to find this.
+[15:12] >> No, it's crazy. It's crazy.
+[15:15] Um,
+[15:15] and yeah, and for that because can that
+[15:19] justify
+[15:21] the compute if you have a bigger context
+[15:23] all the time, to double the price,
+[15:26] that's That feels weird, no? I don't
+[15:27] know.
+[15:28] >> Yeah, it's weird, but
+[15:29] >> Yeah.
+[15:30] Uh so, yeah.
+[15:31] >> it's also for competing. They need a
+[15:33] bigger price, but they want to compete
+[15:35] with the rest, so they give a discount
+[15:36] on a smaller input. Maybe that one.
+[15:39] >> Yeah. Yeah.
+[15:41] Uh Okay, this one is one like for Muse 1
+[15:44] uh four input 20 cent on cash input and
+[15:47] 20 output per million token. Pricing per
+[15:51] token is not yet announced for Muse 1 uh
+[15:53] full.
+[15:54] >> That's even more expensive than
+[15:55] >> Yeah. Like
+[15:58] Uh yeah, cash input input four So, four
+[16:01] and output 20, and on Claude, it was
+[16:05] input 10. So, okay. So, basically,
+[16:07] they're lying on the on
+[16:09] >> the Opus.
+[16:10] >> Yeah.
+[16:11] But, I'm pretty sure they're going to be
+[16:12] aligned to on Fable for the full one.
+[16:16] >> Yeah.
+[16:17] >> Yeah.
+[16:18] >> See, that's why you want to ask to try
+[16:20] and do that with Haiku, because that's
+[16:22] so cheap.
+[16:23] >> Yeah, but like Do you bro, do you use
+[16:25] Haiku?
+[16:26] >> I use it on some stuff.
+[16:28] >> To code?
+[16:29] >> No, not to code, for other stuff.
+[16:31] >> Yeah, yeah, habit.
+[16:34] >> No, for for analyzing tickets
+[16:36] >> Oh, yeah, yeah, yeah, yeah. Yeah.
+[16:38] >> Yeah, I'm not not sending that to Opus.
+[16:40] >> Yeah, no.
+[16:42] Like even the Opus 5 or Sonnet, maybe.
+[16:46] But, like if you put in in your
+[16:49] like you have a SAS, you put in the chat
+[16:51] of the agent there,
+[16:53] uh you don't want to Opus.
+[16:56] And I'm not sure you want Sonnet 5 5,
+[16:58] neither.
+[16:58] >> No.
+[16:59] >> Like yeah.
+[17:00] >> No, no. Imagine your competitor just
+[17:03] automating so many questions and getting
+[17:06] you bankrupt.
+[17:07] >> Yeah. No, it's Yeah, exactly. I mean,
+[17:10] yeah, but like then you use the credit
+[17:12] usage of the user, but like still
+[17:15] it's Yeah, you you just ask one question
+[17:18] one round and then you out.
+[17:19] >> Yeah.
+[17:20] >> So yeah, it's annoying.
+[17:21] Um
+[17:22] Okay, so yeah, like office 55 max 50 58.
+[17:27] And Muse is above 51. Yeah, okay.
+[17:31] And six where is the
+[17:35] GPT six sold at max is below Astra?
+[17:40] Really?
+[17:41] >> I thought Astra was worse.
+[17:44] >> At max max.
+[17:46] Okay.
+[17:47] >> Since it came out the newest one, I'm
+[17:48] not using Astra anymore.
+[17:50] >> Yeah, yeah, yeah, it's too expensive
+[17:52] like you prompt yeah, you prompt twice
+[17:53] and then bye-bye. You next.
+[17:55] >> Exactly.
+[17:56] >> Yeah, it's annoying.
+[17:58] >> [clears throat]
+[17:59] >> Uh okay, GPT GPT GDP file.
+[18:04] Okay.
+[18:05] Back.
+[18:07] >> But what did you have Muse do just to
+[18:09] get rain 50%?
+[18:12] >> Uh I'm going to show you that right now.
+[18:17] Performance warning. No.
+[18:20] Just change replace.
+[18:23] Replace
+[18:25] window. Terminal.
+[18:28] Cool.
+[18:30] Uh back.
+[18:38] Okay.
+[18:40] Um
+[18:42] So I put it in
+[18:45] the GenFit code base.
+[18:47] >> Mhm.
+[18:47] >> I did the code base the GitHub board the
+[18:50] current pull request PRs and tell me
+[18:53] what you think of the code base what's
+[18:54] left to be done by
+[18:56] uh
+[18:56] for the next release and the quality of
+[18:58] the repo in general.
+[18:59] >> Uh yeah, well, that's a big question.
+[19:02] >> Yeah, that would be
+[19:03] >> [laughter]
+[19:03] >> like
+[19:04] >> That's not like check this function and
+[19:07] and say what you want. You just say
+[19:08] check everything.
+[19:09] >> because I don't want it to work right
+[19:12] away of my code base, right? I mean,
+[19:14] yeah, okay. Okay, that's a 2 million
+[19:16] line. Yeah, whatever.
+[19:18] >> Yeah, okay, you're right.
+[19:20] >> [laughter]
+[19:21] >> Um
+[19:22] >> Compared to other people have a few
+[19:24] thousand lines,
+[19:25] >> Yeah.
+[19:25] >> then it's a big difference.
+[19:27] >> Uh okay, and I want to show
+[19:32] the usage.
+[19:34] Um Meta API
+[19:36] >> Yeah.
+[19:36] >> Uh
+[19:36] >> The only thing I'm always curious about
+[19:38] is
+[19:39] is everybody
+[19:41] at Meta using Mouse internally as well?
+[19:44] >> Oh, yeah, like 1% like for example, I'm
+[19:47] pretty sure like potato only use Grok
+[19:50] now.
+[19:51] >> Yeah.
+[19:51] Yeah, yeah, because that's a company and
+[19:53] they don't use the other ones.
+[19:55] >> Exactly. And uh okay, so I have
+[19:59] that
+[20:03] uh subscribed and I have the
+[20:07] code high subscription,
+[20:10] which is yeah, the 5x. Uh yeah, 12 $13.
+[20:14] >> Mhm.
+[20:15] >> So, I don't uh
+[20:19] I didn't choose the most expensive one.
+[20:21] I didn't I didn't do the 200 one.
+[20:24] >> Yeah.
+[20:28] >> But yeah, just this audit one prompt
+[20:31] um
+[20:33] I didn't show my card, right? Payment
+[20:35] method cool.
+[20:36] >> No, I didn't see it.
+[20:37] >> Yep, okay.
+[20:39] Uh tech okay, because uh
+[20:42] >> But then again, how was the result?
+[20:44] >> Um I'm going to show you.
+[20:45] >> Oh, I'm going too fast.
+[20:48] >> Uh no, I want to see the
+[20:51] Dev Meta pricing.
+[20:54] Dev Meta AI
+[20:57] projects overview [snorts]
+[21:00] Where are the subscription?
+[21:06] What?
+[21:09] Okay. Here they are, right?
+[21:11] >> Uh everyday
+[21:12] they don't have the price.
+[21:13] >> Well, it's here. It's It's so hard to
+[21:15] read. $5 a month.
+[21:17] >> Oh, [ __ ] Okay, yeah.
+[21:18] >> Yeah, so maybe they need to train their
+[21:20] own on UX and UI because
+[21:23] >> Yeah, it's that's bad.
+[21:25] Uh yeah, okay. So, I took this one. I
+[21:26] took the high usage. So, it's basically
+[21:28] the 20 bucks
+[21:30] uh
+[21:31] one, right?
+[21:32] >> Yeah.
+[21:32] >> From Claude.
+[21:33] >> Because your project is big.
+[21:35] >> Yeah, like probably like 1.5 million
+[21:38] code, basically.
+[21:40] Uh tag, block list, path. Okay.
+[21:44] Um and yeah, 200 maximum usage, 80 80
+[21:48] 80 times more usage than the everyday
+[21:50] usage plan. Let's go.
+[21:52] Okay, fair enough. Cool. So, that's the
+[21:54] price plan.
+[21:55] >> But everyday usage, if you check it, it
+[21:57] says 10 to
+[21:59] >> Okay.
+[22:00] >> five to 10 prompts per day. Of every
+[22:02] five hours.
+[22:03] >> Yes. Oh, yeah, yeah, yeah.
+[22:05] So, Yes, five prompts.
+[22:07] >> Well, that's not average.
+[22:10] >> Oh.
+[22:10] >> That's like a
+[22:12] Oh, you hear the dog in the background?
+[22:14] >> Yes.
+[22:14] >> Yeah, somebody was ringing the door.
+[22:16] >> Oh, okay. Yeah, it does that, too.
+[22:19] >> Yeah, yeah, yeah. And this is a bigger
+[22:20] dog, not a small one.
+[22:23] Uh yeah. Well, they are already gone,
+[22:25] so.
+[22:26] >> Okay.
+[22:28] Um okay. So, yeah, I'm going to show
+[22:31] what I've
+[22:32] done. Okay. Path.
+[22:35] >> This is the best protection for our AI
+[22:37] software, right? All the Mac minis here,
+[22:38] and we have two guard dogs.
+[22:41] >> [laughter]
+[22:41] >> Yeah, for real. Like I especially with
+[22:43] your dogs.
+[22:44] I want to want to Yeah. Play with them.
+[22:48] Too big for that. Uh okay. So,
+[22:50] production audit 64 100, risky internal
+[22:53] beta, small do not get the release on 17
+[22:56] of October as currently scoped. Engine
+[22:58] engineering is substantially better than
+[23:00] the release management. The code base
+[23:01] Yeah, okay, because I had some pull
+[23:03] requests open.
+[23:05] Yeah, whatever.
+[23:06] Uh strength and finding the tree, real
+[23:07] mono repo with client 10 C apps, six app
+[23:11] surfaces,
+[23:12] uh extension, 46 package. Jesus.
+[23:16] Um merge the quad rail, release
+[23:18] engineering is
+[23:19] unusually mature for uh 0.x really uh
+[23:23] release.
+[23:24] Releasing, blah blah blah.
+[23:26] There are 37 workflow
+[23:29] workflow flows including code QL, secure
+[23:31] security scan, coverage, blah blah.
+[23:34] Okay, cool.
+[23:35] >> [snorts]
+[23:35] >> Well, C app for example, I think it
+[23:37] repeated like yeah, it repeated the same
+[23:39] sentence twice.
+[23:41] >> Yeah, it did.
+[23:43] >> Like, what the [ __ ]
+[23:45] Uh strength, weakness, real report. So,
+[23:48] that's the same [ __ ]
+[23:49] Scale [snorts] is not risk. 10,000
+[23:52] 46 package mean the dependency ratchet
+[23:54] and constructor limit the PR keep
+[23:56] hitting. Okay, whatever.
+[23:57] Um one is before tagging in root package
+[24:00] say 2.7.
+[24:02] Seven. Okay.
+[24:04] Yet get tag listed 0.7 at the top. What?
+[24:08] Under the old version contract. Okay, I
+[24:10] will have a look at that.
+[24:12] Uh the board is the problem, not the
+[24:13] code. Open PR, blah blah blah.
+[24:17] 94 open. Yeah, I mean
+[24:20] Okay, I did not I have backlog, in
+[24:23] progress.
+[24:25] You might need review and down and I
+[24:27] think he counted like everything.
+[24:29] >> Yeah.
+[24:30] >> Yeah.
+[24:31] Uh QA peak, whatever. Open pull are
+[24:33] mergeable but blocked. So, that's done,
+[24:35] it's fixed. And must fix blocker. It
+[24:38] didn't talk about like yeah, I would
+[24:40] uh refactor this part or whatever. So,
+[24:43] it's a bit superficial audit in a way.
+[24:45] It's just like current state of the code
+[24:48] base.
+[24:48] >> Mhm.
+[24:49] >> [clears throat]
+[24:50] >> So,
+[24:51] yeah.
+[24:52] It's not that crazy. I asked it like how
+[24:55] to use in T3 code Theo's said that uh
+[24:58] it's supported. I checked it and it
+[25:01] didn't see it, so there is that.
+[25:03] >> Thank you, Theo.
+[25:04] >> Yeah.
+[25:05] Um thanks.
+[25:08] So, we have that. Uh
+[25:10] tick tack.
+[25:13] So, yeah, it's a bit like uh
+[25:15] expensive.
+[25:17] One question
+[25:19] mark stuff, I think.
+[25:22] >> Yeah, it is, but
+[25:23] >> Yeah.
+[25:24] Uh yeah.
+[25:25] >> give it some time and let's see on the
+[25:27] timeline on next what other people are
+[25:28] telling about it and then see if it is
+[25:31] worth trying again.
+[25:33] >> Alexandre Wong said the uh responsible
+[25:36] for like chief
+[25:37] Oh, yeah, chief AI officer at Meta. So,
+[25:40] that's the guy who launched it.
+[25:42] Um it's not good as Opus 55 on coding
+[25:45] for sure, but also there is a bunch of
+[25:46] bug right now that we are looking into.
+[25:49] >> Well, at least he is honest. That's
+[25:50] good.
+[25:51] >> Yeah. I took 200 views on that, so yeah,
+[25:54] it's interesting.
+[25:55] All right, okay.
+[25:56] Um yeah.
+[25:59] Thanks. Uh so, yeah, if you want I guess
+[26:03] if you want to try it, uh
+[26:04] maybe wait a bit.
+[26:07] >> Yes. Make sure that it's probably stable
+[26:10] and then test it because otherwise
+[26:12] they'll release a better version in a
+[26:13] week and you have to do all your testing
+[26:15] again.
+[26:15] >> Yeah, exactly. All right, the benchmark
+[26:17] and stuff. I haven't watched like they
+[26:19] launched it, they max it on the launch
+[26:21] and then a week after then it's [ __ ]
+[26:24] >> Yes.
+[26:24] >> So, yeah.
+[26:30] Sorry.
+[26:31] Uh okay, so what else do we have? Um
+[26:35] So, Zach Stone.
+[26:38] No artificial intelligence. We good. We
+[26:41] good.
+[26:42] Tick tack. Okay, so that's it. Oh, yeah.
+[26:46] Um Alexandre like share some videos
+[26:50] down with uh Muse.
+[26:52] And that's kind of good. Like even like
+[26:55] uh you can see on the timeline a lot of
+[26:56] people are sharing like Claude Claude uh
+[26:59] um Office 55 uh videos like build
+[27:04] as um yeah, animate motion animation and
+[27:07] stuff. And those video are freaking
+[27:09] cool.
+[27:11] Um yeah, I don't know if it's uh
+[27:15] if it's a Muse video. I don't think they
+[27:17] have an image or video model inside,
+[27:19] right?
+[27:20] >> I don't know. I didn't test it.
+[27:22] >> Um new sort of my image pointing. Okay,
+[27:26] so that's
+[27:27] image pointing benchmark. Really?
+[27:30] Dedicate
+[27:31] dedicated and specified
+[27:33] bench.
+[27:34] >> You have to find something that you're
+[27:35] good at.
+[27:36] >> Yeah.
+[27:37] >> I don't say we are better than the rest.
+[27:38] >> Yeah, exactly.
+[27:40] Uh doc, so that's pretty cool. Go to
+[27:43] this output from Muse wonder. I try to
+[27:46] keep the prompt really simple so I can
+[27:47] be creative.
+[27:49] Uh 3GS experience inspired by the
+[27:52] artistic output uh uh uh
+[27:54] and this is what it builds.
+[27:56] Uh that's not crazy.
+[27:58] >> [snorts]
+[27:59] >> Hell, we have seen far better ones.
+[28:01] >> Yeah.
+[28:03] >> But they need to start somewhere.
+[28:05] >> Yeah.
+[28:06] I mean if if they can do that in just 1
+[28:08] year, that's pretty impressive for sure.
+[28:11] Um
+[28:13] Muse wonder so far
+[28:16] uh Muse wonder marks
+[28:18] uh lower the price and 3D project seen
+[28:21] for both model.
+[28:24] I prefer this output.
+[28:26] >> Mhm.
+[28:27] >> No?
+[28:29] Or maybe I think this one is better.
+[28:32] I've not not sure like maybe the
+[28:34] gravity.
+[28:41] Yeah, that's that's way better, right?
+[28:43] >> Yeah.
+[28:45] But also two and a half times more
+[28:47] expensive.
+[28:48] >> Yeah.
+[28:49] >> [clears throat]
+[28:49] >> Yeah, but like what do you prefer like
+[28:51] to have a one shot prompt expensive
+[28:54] output, but you're going to keep it or
+[28:56] five time like Because
+[28:59] >> It also depends if if you still need to
+[29:01] make changes to Opus because you don't
+[29:03] like the colors and everything, it will
+[29:05] cost you $16 again. And you're at Muse,
+[29:07] you can see a first version not perfect,
+[29:09] but
+[29:10] you have some budget left to
+[29:12] changing.
+[29:13] >> Yeah, so you would like to have a scene
+[29:15] with Muse and then Opus to polish it.
+[29:18] >> Yeah, that's what I would do.
+[29:20] >> Yeah.
+[29:21] Uh
+[29:22] thanks is a work of art. I appreciate
+[29:24] >> Yeah.
+[29:25] >> All right, okay. Okay, that's cool.
+[29:28] Uh
+[29:29] Muse wonder just got better.
+[29:32] >> Everybody look at my flying cow.
+[29:34] >> Yeah.
+[29:37] Expect the unexpected. Oh.
+[29:39] Muse wonder made this video just based
+[29:41] on the lyrics of the song itself. I
+[29:43] literally told it to build every scene.
+[29:47] >> Breaking news, every city across America
+[29:50] is feeling the effects of the recession.
+[29:52] The American people are looking for a
+[29:54] sign of change. From city to city, black
+[29:57] and silver American flags are popping up
+[30:00] as a symbol of that change.
+[30:02] Record high gas prices, staggering
+[30:05] unemployment rates.
+[30:07] >> That's not bad.
+[30:11] Uh
+[30:14] Okay, we have identified and fixed the
+[30:16] issue that was causing the unusually
+[30:17] fast quote. Oh, okay. Fair enough.
+[30:20] Muse got Rosetta.
+[30:22] Fair enough.
+[30:23] Muse wonder, yeah.
+[30:25] >> Yeah, but seeing all this and what you
+[30:26] tested, are you going to use Muse more
+[30:29] often or are you saying
+[30:30] >> I was not convinced 100%.
+[30:34] I think I will keep the 20 euros
+[30:37] subscription to as a
+[30:40] help like on the side.
+[30:42] >> Mhm.
+[30:43] >> if I run out of uh yeah other models.
+[30:47] But uh also for the same price you can
+[30:49] you can just have another cloud account,
+[30:52] right?
+[30:53] >> Yes.
+[30:54] >> Like okay.
+[30:56] Uh feels great using this free card with
+[30:58] 10 sub agent at once for code review.
+[31:01] Already found a lot of issue left over
+[31:03] by his previous 6.1 Soul Walker. And
+[31:06] yeah, Voxel Coliseum with one the X I.
+[31:13] Okay.
+[31:18] But okay, so Theo did a video
+[31:22] um
+[31:23] about Muse and he shared his thought
+[31:25] about it.
+[31:27] Back.
+[31:29] Uh so
+[31:30] okay, so that's the front end for Muse.
+[31:33] Kind of [ __ ]
+[31:35] Like it's it's a bit like 220 lovable
+[31:38] websites.
+[31:39] 224
+[31:41] um
+[31:44] The gap is so weird that both are nearly
+[31:46] identical in token efficiency, but BF so
+[31:48] different full scores equivalent to Opus
+[31:51] 6 side with fewer token on artificial
+[31:54] analysis. None full score below uh
+[31:58] 6.1 Soul with the same token usage as
+[32:00] full higher than Soul.
+[32:03] Opus yeah. Like
+[32:05] those benchmark are like we already
+[32:08] talked about that last time, right? Like
+[32:11] When you code something with it then and
+[32:14] it's not working like
+[32:15] >> Yeah, it's going to have a good
+[32:17] benchmark, but it needs to work
+[32:19] properly.
+[32:19] >> Yeah.
+[32:20] And now for example like Rock
+[32:23] uh it can't finish a task anymore.
+[32:27] Like
+[32:29] >> [snorts]
+[32:29] >> I have hard time using 4.7.
+[32:32] >> Yeah, I'm really hoping he comes with
+[32:34] 4.8 or 4.9 fast.
+[32:38] >> Yeah, because I mean if they still ship
+[32:41] some models like that that's on par of
+[32:43] that. Yeah, the
+[32:45] of the other models like
+[32:47] people can switch for sure. I don't
+[32:49] know.
+[32:50] Um because also I mean there is a play
+[32:53] for Muse to publish their Muse
+[32:57] and to use those model inside Muse like
+[32:59] Grokbot.
+[33:00] >> Mhm.
+[33:01] >> And [clears throat] have some
+[33:02] interesting play for sure. Like for
+[33:04] example
+[33:05] um
+[33:07] Alex Finn shared
+[33:09] Nope, this one.
+[33:10] Uh one of his
+[33:12] like the first autonomous dollars
+[33:15] generated with our Grokbot. Couple of
+[33:17] days ago Grokbot built a micro business
+[33:19] for me that has been maintaining by
+[33:21] itself.
+[33:22] I've run the social media. It will add
+[33:24] gen use cases.
+[33:28] So it's just a website to tell what's
+[33:31] the use case you can have with um
+[33:34] um
+[33:36] for AI.
+[33:37] Because I think that's a lot of question
+[33:39] that people ask Alex what should I do
+[33:41] with this model blah blah blah and he
+[33:43] basically built a website for that and
+[33:45] he's selling sponsors on it.
+[33:48] >> Okay.
+[33:50] >> So
+[33:51] that's what it did
+[33:53] and the first sponsor already sponsored
+[33:54] a spot for 500. Here how it will go on
+[33:57] so far. Grok built a business, announced
+[33:59] it on X. 10 of thousands of people went
+[34:02] to the site. Grokbot added a newsletter
+[34:04] support and collected 1500 newsletter
+[34:06] signups.
+[34:07] >> That would take us like a year.
+[34:09] >> Yeah, but I mean a newsletter is nice
+[34:12] because
+[34:14] you can sign up people
+[34:16] yourself.
+[34:17] >> Mhm.
+[34:18] >> So you can find like and then then you
+[34:21] send the newsletters and then you see
+[34:22] where it where it sticks. I I need to do
+[34:24] that with uh Forgenfit because that's a
+[34:26] good way to capture other attention
+[34:29] passively from other people.
+[34:31] >> Yes.
+[34:32] >> Uh shipped 40 plus PR to fix issues and
+[34:35] maintain improvement. Decided to
+[34:36] monetize via sponsors.
+[34:39] Added it to the website. Matt from Paint
+[34:41] app bought a sponsor with a link will
+[34:43] now be in the site and in his
+[34:45] newsletters. GrokBot has improved SEO.
+[34:47] Now getting hundreds of people from
+[34:49] Google. Growth compounding.
+[34:52] Autonomous. So
+[34:54] >> It sounds so easy, but I've tried it and
+[34:57] for me it didn't go as easy as he writes
+[34:59] down here.
+[35:00] >> Yeah. I mean, that's that's another
+[35:02] piece of content, too, right? But uh
+[35:05] Um and also like if everyone is trying
+[35:08] to take these tweets, drop it into
+[35:10] GrokBot, and then launch their own
+[35:12] [ __ ] website
+[35:14] uh with like 200 followers, that's not
+[35:17] going to work the same way than Alex
+[35:19] with
+[35:20] half a million followers.
+[35:21] >> Yeah.
+[35:23] >> Like, but again, like those use cases
+[35:28] are good to see again like what uh
+[35:31] um what I want to do with like
+[35:33] cornershop.dev and stuff like that to
+[35:36] have like autonomous
+[35:37] um
+[35:38] small businesses to um
+[35:41] talk to people who sell something even
+[35:44] small. And if it's completely
+[35:46] autonomous, the only cost is just a
+[35:48] usage, right? So you don't really care.
+[35:50] >> Yeah, yeah. And if he sells like $500 a
+[35:53] week or sorry, a month, that's good
+[35:55] enough for one.
+[35:57] >> Yeah. It's paid for the subscription by
+[35:59] itself, right?
+[36:00] >> Exactly.
+[36:01] Subscription, VPS server, everything is
+[36:03] paid for. So now he can just keep on
+[36:05] going and scaling.
+[36:07] >> Oh, they are
+[36:08] >> Also shows he's at 10,000s of visitors
+[36:11] and 1,500 newsletter subscribers. If you
+[36:13] compare that to his followers, then you
+[36:16] know what percentage did it.
+[36:18] >> Exactly.
+[36:19] >> Then you know how hard it is if you
+[36:20] don't have the following.
+[36:22] >> But also like it's a it's a really small
+[36:25] project. But it's also a proof that the
+[36:28] most important thing is to have the
+[36:29] audience because
+[36:31] you can do that like unlimited amount of
+[36:33] time.
+[36:35] Uh
+[36:36] again and again and again, right? So,
+[36:38] yeah.
+[36:39] It's uh top view of my website, probably
+[36:42] the first ever screenshot, whatever.
+[36:44] Normal person will have to sit a lot for
+[36:46] 5 years. There is nothing I have done
+[36:47] anyone else can do.
+[36:49] It helps to be popular YouTuber and he
+[36:51] ran though who tries to do the same
+[36:53] thing and get much more different
+[36:54] results.
+[36:55] >> It doesn't work the same as
+[36:56] normal people like, bro.
+[36:58] >> Yeah, exactly.
+[36:58] >> Yeah.
+[36:59] >> He just says below, he puts in the work
+[37:02] and has been building for so many years
+[37:03] and this this is the result.
+[37:06] >> Yeah. Orpheus is not wrong. I'm just
+[37:07] telling everyone that can start a boat
+[37:09] business like you did won't yield them
+[37:11] the same result. Yeah.
+[37:13] >> Yeah.
+[37:14] >> The Grow Bot said the 600 I you did.
+[37:16] Grow Bot decided to make the price 500
+[37:18] and increase it for every sponsor after.
+[37:20] Yeah.
+[37:20] >> Oh, that's cool.
+[37:22] >> Yeah.
+[37:23] >> That's like creating FOMO if you want to
+[37:25] be on it.
+[37:25] >> Yeah, but that that's all of the odd
+[37:28] beat.lol websites uh process, too.
+[37:32] >> Yes.
+[37:32] >> Um you sell it for cheap and then every
+[37:35] time you have a buyer, then the price
+[37:37] increase, blah blah blah.
+[37:38] >> It goes up.
+[37:39] >> Yeah.
+[37:40] Um micro business that generate 10,000 a
+[37:42] year. Yeah, okay, whatever.
+[37:44] Um cool.
+[37:46] So, that was the tweet. So, yeah. What I
+[37:49] want wanted to say is like Mews can have
+[37:53] the same playbook and then if they have
+[37:55] those Mews wonder model inside,
+[37:58] then they can compete uh in the
+[38:01] execution of
+[38:03] those um
+[38:05] autonomous business.
+[38:07] >> Mhm.
+[38:08] >> And Facebook/Meta has
+[38:11] billion of users. Like, I don't know how
+[38:13] many users are using Facebook still
+[38:16] after 25 years every day.
+[38:19] >> Yeah, it's it's still amazing that he
+[38:21] kept it going for so long.
+[38:22] >> Yeah, but also it's not the same crowd
+[38:26] than X, right?
+[38:27] >> Yeah, yeah, it's fully different.
+[38:28] >> Exactly. Like if they give Muse access
+[38:32] to Facebook people,
+[38:34] uh
+[38:35] then there is money to be made for sure.
+[38:38] Because uh if you can contact leads the
+[38:40] same way you can contact leads on
+[38:42] LinkedIn on X, bro, that's that's
+[38:45] amazing.
+[38:47] Uh okay, so that was Alex stuff and just
+[38:50] quickly reviewed what's the Theo said
+[38:54] above above on his like uh use cases.
+[38:59] Um because
+[39:02] he said that
+[39:04] I need to I need to use it more, but
+[39:06] like okay.
+[39:07] Uh 5.5 Muse wonder like as a S tier one,
+[39:10] A for 6.1 gap I don't know, okay.
+[39:13] >> Yeah.
+[39:14] >> I'm not saying that Opus is just as
+[39:16] capable. I'm not recommending replacing
+[39:17] Opus with Muse. Saying like the um I
+[39:20] like them a similar amount.
+[39:22] I'm doing most of my work with a combo
+[39:24] of Opus and Wonder currently. I like
+[39:26] this model. Um
+[39:29] it's all different. It feels like bro, I
+[39:32] don't really care about like how it I
+[39:34] mean
+[39:34] >> We want results.
+[39:36] >> Exactly.
+[39:37] Uh
+[39:38] entire different flavor that I Muse to
+[39:40] from other LLMs.
+[39:44] Um when I start
+[39:46] to do this stuff all day, the stuff that
+[39:47] are all different matters a lot. I find
+[39:49] it really
+[39:51] direct and readable on on yeah, okay,
+[39:53] whatever.
+[39:54] Back.
+[39:56] Um
+[39:58] So yeah, he he likes the way it speak.
+[40:00] >> Mhm.
+[40:02] >> Um so yeah, I need to use it more. Like
+[40:04] you need to use it more to have an
+[40:06] opinion on that, but yeah. I don't know.
+[40:07] >> Yeah, you need to use it for a few days
+[40:09] just to
+[40:10] have a proper opinion and and to make
+[40:13] sure that you know I've tested
+[40:14] everything.
+[40:15] >> And like for example, if you just go
+[40:18] from scratch and then you have that kind
+[40:20] of input for front end. I'm not putting
+[40:22] Muse on top of that right? Like
+[40:25] It's not it's not good.
+[40:27] >> [clears throat]
+[40:28] >> Uh page here, okay.
+[40:30] Muse wonder full to fix Yeah, okay. So
+[40:32] ask Opus GPT and Muse wonder to full to
+[40:35] fix a bug. Opus found the root cause and
+[40:38] filled the PR.
+[40:40] GPT 6.1 asked a question, crashed
+[40:43] from an [snorts] insane question to
+[40:45] interrupt found the bugs, fix it, wrote
+[40:47] 300 line of test, and explain it's
+[40:49] impossible to understand them.
+[40:51] >> Yes.
+[40:52] >> Muse wonder
+[40:54] full found a small PR. Someone else had
+[40:56] filled and said, "You should probably
+[40:58] merge this in
+[41:00] >> [laughter]
+[41:01] >> Well, if the solution is already there,
+[41:04] that's that's a good reply.
+[41:06] >> I mean, yeah, but I okay, so I don't
+[41:09] know if if Muse went directly to
+[41:12] something else
+[41:13] than reply or yeah, you're right. Like
+[41:16] this pull request solved what he asked
+[41:18] for.
+[41:19] >> Mhm.
+[41:20] >> I don't know.
+[41:22] Um
+[41:23] That would be interesting. Confirm
+[41:25] fix will not even work. I found so much
+[41:27] more readable.
+[41:30] They broke and do [ __ ] anymore. Yeah.
+[41:32] Why not Grok model?
+[41:36] >> No reply.
+[41:37] >> Yeah.
+[41:39] Unlikely Gemini for I going to be yours
+[41:42] next five. Yeah.
+[41:45] This record yes, okay. Ah, the nightly,
+[41:48] okay. I I need to
+[41:51] try the nightly then.
+[41:53] Uh how do we fix a bug up in it? Really?
+[41:55] They created that to me.
+[41:57] >> Yeah.
+[41:58] >> Yeah, maybe
+[41:58] >> Some people are like
+[42:00] having no life and creating
+[42:03] >> I mean, no, but
+[42:03] >> comic book strips of everything.
+[42:05] >> Yeah. But that's one prompt.
+[42:08] I mean, [snorts] so they can use men.
+[42:11] >> Yeah, I know, but still.
+[42:13] >> Mhm.
+[42:13] >> I have better things to do.
+[42:15] >> [laughter]
+[42:16] [snorts]
+[42:16] >> Yeah.
+[42:18] And that's probably what we should go
+[42:19] back to it, right? It's like, yeah, it's
+[42:21] already four.
+[42:22] Uh but
+[42:24] I mean, again on the timeline and also
+[42:26] like
+[42:27] the
+[42:28] um
+[42:29] Mark
+[42:30] Zuck
+[42:32] the reach
+[42:33] of Zuckerberg on the timeline is it's
+[42:36] not that crazy, 5 million.
+[42:39] Like, for model release that's nothing.
+[42:43] >> No.
+[42:44] >> So, yeah, I don't know if the X the the
+[42:46] the people on X will uh use Muse or not.
+[42:49] >> But do you follow Mark Mark on X?
+[42:52] >> Yes.
+[42:53] >> Okay.
+[42:53] >> Uh oh, no.
+[42:54] >> I don't.
+[42:55] >> I don't.
+[42:56] >> No, he's missing the devs.
+[42:59] >> Yeah.
+[43:00] Like, 2.5 2.4 million followers. It's
+[43:03] nothing. It's [ __ ] Zuckerberg.
+[43:06] Yeah.
+[43:07] But
+[43:07] >> I think if you ask most devs, who do you
+[43:09] like more
+[43:11] Elon or Mark, everybody will say Elon.
+[43:13] >> Yeah, because he's an engineer. I mean,
+[43:15] Mark too, but
+[43:16] >> Yeah, but
+[43:17] he's different.
+[43:19] >> Yes. He's a
+[43:20] reptilian.
+[43:21] >> Yeah.
+[43:22] >> [laughter]
+[43:24] >> But yeah, are you going to give a try to
+[43:26] Muse?
+[43:27] >> Uh
+[43:28] well, once you have said that it's good
+[43:30] enough, then I will try it, but seeing
+[43:33] your result right now, I don't mind the
+[43:35] $20. I don't want to spend time on it.
+[43:38] >> Yeah. Yeah, I know exactly. And like um
+[43:41] we already been served well from uh
+[43:44] Claude. Less from OpenAI and more
+[43:47] >> winning.
+[43:47] >> Yeah. Yeah, like um
+[43:50] >> I just small one.
+[43:52] I activated my promotion on Claude
+[43:54] because I have the 20X subscription and
+[43:56] it gave me a monthly $200 free API
+[44:01] budget.
+[44:02] >> Yes.
+[44:02] Yeah. Are are are you going to do
+[44:04] something with those API budget
+[44:06] allocation or yeah? Oh yeah, because you
+[44:08] use it on your Mac Mini, right?
+[44:10] >> I use it on my Mac Mini, but also my
+[44:12] ticket system and
+[44:15] for the stuff that I want to automate
+[44:17] online,
+[44:18] but I haven't done it. The $200 is
+[44:21] perfect to just start testing and
+[44:23] building.
+[44:25] >> Mhm.
+[44:25] >> And they are smart because eventually
+[44:27] when it works and I see that it saves
+[44:29] time, then I don't mind going to four or
+[44:31] $500.
+[44:33] >> Yeah. Oh,
+[44:34] okay.
+[44:35] >> And you are testing now the
+[44:38] for the $200, I'm for sure going to test
+[44:40] the Haiku, Sonnet, and Opus.
+[44:44] And I'm not going to test the Codex
+[44:46] models anymore in API.
+[44:48] >> Mhm.
+[44:49] >> Because I have free budget, so I think
+[44:51] they are just buying my usage really
+[44:53] cheap.
+[44:54] >> Yeah.
+[44:55] That's [snorts] pretty smart.
+[44:57] Mhm.
+[44:58] I need to
+[44:58] >> Because if you know that it works,
+[45:00] you're not going to switch to other
+[45:01] models and retest everything.
+[45:03] >> No, exactly. And like 200 a month, yeah.
+[45:06] That's
+[45:07] That's not a lot of session, but yeah,
+[45:08] if you like you're not going to do all
+[45:10] your refactor this mono repo, but you're
+[45:12] going to like uh
+[45:13] again, check email, stuff like that.
+[45:15] >> Analyze this, analyze this PDF, give me
+[45:17] a summary, and stuff like that.
+[45:21] >> Okay, so looks like Muse is not too bad,
+[45:25] but maybe
+[45:27] >> It didn't win a heart yet.
+[45:28] >> Yeah, it's not It didn't
+[45:30] win a heart yet.
+[45:31] >> No.
+[45:32] >> Yes. So yeah, let's give it a a time and
+[45:35] let's see if at the end of the day we're
+[45:36] going to increase our subscription in a
+[45:39] week or two to 200 a month
+[45:41] >> Yeah.
+[45:41] >> and spend like
+[45:43] too much money on AI.
+[45:44] >> And there is one more thing.
+[45:46] I have such a bad experience with all
+[45:50] the meta
+[45:51] uh platforms.
+[45:54] I don't want to start and have to get
+[45:56] another platform, and that's so
+[45:59] complicated with so many options.
+[46:00] >> Yeah. Oh, yeah, yeah, the meta business
+[46:03] uh
+[46:04] >> Yeah, meta business for the WhatsApp and
+[46:06] for the ads.
+[46:08] It's so big and so hard to find
+[46:10] everything and once you know something,
+[46:12] they just flip everything.
+[46:13] >> Yeah, yeah, that's
+[46:16] But yeah, okay, so that's the that's
+[46:18] where we conclude our live stream and
+[46:20] then uh yeah.
+[46:21] >> Yes.
+[46:21] >> I'm going to make a video out of it.
+[46:22] >> Is it like muse or muse or muse? Which
+[46:25] one?
+[46:26] >> I mean, yeah, for now we stand by for
+[46:28] now, I would say.
+[46:30] And uh
+[46:32] yeah, let's see where it goes. Let's
+[46:33] let's
+[46:34] uh And Andrew No, Alexander to uh fix
+[46:38] all of the bugs and see where it goes
+[46:39] after that.
+[46:40] >> And maybe it's more wonderful next time.
+[46:42] >> Yes. Yeah,
+[46:44] oh, yeah.
+[46:45] >> [laughter]
+[46:47] >> But yeah, everyone, thank you so much
+[46:49] for your time. Uh like, subscribe, share
+[46:51] the video. And Michel, I will see you
+[46:53] next week.
+[46:54] >> Yes, see you next week.
+[46:56] >> Cheers. Bye-bye, everyone.
