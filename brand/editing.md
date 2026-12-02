@@ -55,7 +55,7 @@ Record when the recording is available to edit and when the first complete cut i
 | --- | --- | --- |
 | Hosts first | The default shot is Vincent left, Mitchell right, a steady 50/50. In screenshare stretches, rebuild the 50/50 from the cam tiles (static crop, no zoom). Hosts on screen at least 80% of the runtime | 11 Nov |
 | Calm cutting | Adult pacing. No micro-cuts under about 0.5 s; cuts closer than 2 s apart are merged. No jumpy cutaway churn | 11 Nov |
-| Hard cuts only | No fade to black, no dissolves, no alpha fades on overlays. The show's slash transition is the one exception (below) | 3 Nov |
+| Hard cuts only | No fade to black, no dissolves, no alpha fades on overlays. Two exceptions (below): the show's slash transition, and the pixel opening on recaps and Shorts (2 Dec) | 3 Nov; 2 Dec |
 | No text cards | No title cards, no topic-label cards between segments, no topic label on screen | 3 Nov |
 | No zoom on people | Zoom on screen content only, and only on a proving number or a specific point | 4 to 5 Nov |
 | Key-stat punch-in | When a host says a proving number (views, impressions), punch in about 4x on the stat on screen, a fast eased push timed to the spoken word, hold, then hard cut back. Never on people | 11 Nov |
@@ -85,7 +85,9 @@ Record when the recording is available to edit and when the first complete cut i
 
 ## Transition
 
-The show transition is the red slash, tightened (13 Nov, option 1): 1920x1080, 60 fps, ProRes 4444 with alpha, 0.40 s, the picture hard-cuts at frame 10, with its whoosh embedded. Master: `~/content/brands/shipshitshow/_assets/transitions/stinger-standard.mov` (builder in `src/`). Used between chapters and idea changes; never recolored. It is the only fade-like exception to the hard-cuts rule, and picture cuts inside it stay hard.
+The show transition is the red slash, tightened (13 Nov, option 1): 1920x1080, 60 fps, ProRes 4444 with alpha, 0.40 s, the picture hard-cuts at frame 10, with its whoosh embedded. Master: `~/content/brands/shipshitshow/_assets/transitions/stinger-standard.mov` (builder in `src/`). Used between chapters and idea changes; never recolored. Picture cuts inside it stay hard.
+
+**Pixel opening (Vincent, 2 Dec 2026, on the 261201 Shorts).** Every recap and every Short opens on the show's background plate (charcoal grid with the red asterisk, no text), held about 0.2 s, then broken into pixel chunks over 0.5 s to reveal the first shot, so the video is running at about 0.7 s. It is the pixel animation built in the week of 24 Nov (`editing/scripts/transitions/pixel.py open`, wall style, defaults unchanged): fine-tune details only, never swap the animation. No title card, no text on the plate and no sweep transition at the open. The music bed starts at 0 s under the plate; the voice starts after the hold. Using the pixel break between chapters instead of the red slash is not decided.
 
 ## Outro and end screen
 
@@ -113,7 +115,7 @@ The layout below is the full-bleed layout Vincent asked for on the 261201 Shorts
 | Element | Rule |
 | --- | --- |
 | Selection | One hot take or founder lesson. Never a feature walkthrough, product compliment or install demo (those can go to LinkedIn as they are). Host opinion stays phrased as opinion. A claim that belongs to a guest is held until they confirm it, with the reason in `HOLD.txt` |
-| Open and length | The take is in the first 2 seconds, strongest line pulled forward. Clean held ending of about 0.7 s after the last word. 45 to 90 seconds (14 Nov; was under 60). First line makes sense to a stranger: never start on "and", "but", "because", "that's why", "so" or an "it" with no subject |
+| Open and length | Opens with the pixel opening (see Transition, 2 Dec): plate with the asterisk, then the pixel break, about 0.7 s in all. The take is in the first 2 seconds after it, strongest line pulled forward. Clean held ending of about 0.7 s after the last word. 45 to 90 seconds (14 Nov; was under 60). First line makes sense to a stranger: never start on "and", "but", "because", "that's why", "so" or an "it" with no subject |
 | Layout | Only the active speaker, full screen: a 9:16 window of their camera fills 1080x1920 (2 Dec). No black or charcoal band, no zoom, nobody cut in half. Hard cut when the speaker changes. Captions on the video (about y1180; about y1320 with the low-face override). The animation (b-roll card) sits below the captions, at 15% matte coverage or less |
 | Dynamics | Faster cuts than the video, more b-roll, mascot beats, the same SFX family and music bed at the same levels |
 | Captions | Bold uppercase, at most 3 words per chunk (15 Nov), white with the spoken word in red `#E83B3B`, timed per word. No title text on the video. Never end a chunk on a weak word |
@@ -195,6 +197,7 @@ Nothing in this section is a rule. The [14 Nov editing automation audit](../_adm
 
 ## Change log
 
+- 2026-12-02: pixel opening (Vincent, on the 261201 Shorts): recaps and Shorts open on the background plate with the red asterisk and no text, then the existing pixel break (`pixel.py open`, wall style, 0.2 s hold, 0.5 s reveal) reveals the first shot. No title cards, no sweep transitions. Added as the second exception to hard cuts only. Pixel breaks between chapters are not decided; the red slash stays the chapter transition.
 - 2026-12-02: Shorts layout (Vincent, on the 261201 Shorts): the active speaker fills the full 1080x1920 frame with no bands, hard cuts between speakers, captions on the video and the b-roll animation below the captions. Replaces the stacked two-host layout (12 Nov). The red asterisk sits top left (centre x108 / y460) in this layout. Built by `editing/scripts/shorts/solo.py` in the show repo.
 - 2026-11-19: require shot-specific motion on a transparent canvas for graphics that sit over footage.
 - 2026-11-19: require a named human's final-export sign-off, record first-cut and approved-final times, and verify an FFmpeg rebuild before delivery.
