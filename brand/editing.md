@@ -57,9 +57,9 @@ Shorts and recaps (and every other edited video) use one design template (Vincen
 | --- | --- | --- |
 | Opening | The background plate (charcoal grid, red asterisk, no text) held about 0.2 s, then the pixel break reveals the first shot over 0.5 s. The animation is the one built in the week of 24 Nov (`pixel.py open`, wall style): fine-tune only, never swap it | `OPEN`: wall, hold 0.2, dur 0.5, seed 261124; direction top right on 9:16, right on 16:9 |
 | Transitions | Raw hard cuts within the same idea or the same speaker. The pixel break is the only transition, at the opening and at chapter changes. No red slash, no sweeps, no title cards | `OPEN` (same break) |
-| Cutaways (T1) | The animation over the live shot, the shot Gaussian-blurred under it, hard on and hard off. No dark layer, no fade | `CUTAWAY` blur, `BLUR_SIGMA` 28 |
+| Cutaways (T1) | Shorts: the animation over the live shot, the shot Gaussian-blurred under it, hard on and hard off. No dark layer, no fade. Recaps: the animation plays behind the speaker, see [Animations, recap](#animations-recap) | `CUTAWAY` blur, `BLUR_SIGMA` 28 (Shorts) |
 | Captions | Bold uppercase, at most 3 words a chunk, white with the spoken word in red `#E83B3B`, wherever the piece has captions | `CAP_MAX_WORDS` 3, `RED` |
-| Asterisk | The red master, unmodified, top right in every layout. 9:16: 120 px, centre x820 / y460. 16:9: 96 px at x1120 / y64 on 1280x720 (144 px at x1680 / y96 on 1920x1080), the 16:9 row of [placement](placement.md) | `AST_9x16`, `AST_16x9` |
+| Asterisk | Colour is set per format: **red on Shorts, white on recaps and every other 16:9 edited video** (Vincent, 2 Dec). The unmodified master of that colour, top right in every layout. 9:16: 120 px, centre x820 / y460. 16:9: 96 px at x1120 / y64 on 1280x720 (144 px at x1680 / y96 on 1920x1080), the 16:9 row of [placement](placement.md) | `AST_COLOR`, `asterisk_file()`, `AST_9x16`, `AST_16x9` |
 | Music | "On The Flip" as a flat bed at -40 dB from 0 s (under the opening plate), 0.4 s fade in, 3.3 s fade out, no ducking. Each piece of an episode starts at its own point in the track so neighbouring pieces never open on the same bars | `MUSIC`, `music_offset()` |
 | Push-in | Slow push-in on long single-speaker runs in recaps: 0.0035 of scale a second, capped at 1.10. The only zoom on people | `PUSH_IN` |
 | Loudness | About -14 LUFS integrated, true peak at or below -1.5 dBTP on the encoded file | `LOUDNORM`, `TP_MAX` |
@@ -93,10 +93,20 @@ Shorts and recaps (and every other edited video) use one design template (Vincen
 - **Integrated, not overlaid (11 Nov).** Matte the hosts with Apple Vision person segmentation (`editing/scripts/matte/` in the show repo). The layer order is plate, then motion, then the hosts on top.
 - **Build for the shot (19 Nov).** Design motion against the actual camera frame. Rebuild any full-frame artwork as independent elements on a transparent canvas before placing it over footage. Keep sourced photos as separate elements and integrate them into the animation.
 - **Visible zones only (12 Nov).** The key element of each beat sits above the heads, on the centre seam, or at the edges. Measure how much of it the host matte covers. More than 15% means move or rescale it. If a beat cannot read behind the hosts, put it in front, clear of faces.
-- **Motion from the first seconds (12 Nov).** No static opening.
+- **Motion from the first seconds (12 Nov).** No static opening. In a recap the first 30 to 60 seconds carry the most animation (2 Dec).
 - **No zoom or scale on the hosts** (except the slow push-in, see Shared template). Brand colours only: charcoal, white, red `#E83B3B`. Generated art has no text, no faces and no logos, and is logged in the episode's `assets/manifest.json` with prompt, tool, date and rights.
 - **The Claude pixel mascot (11 to 12 Nov)** animates over the Claude jokes, kept off faces, in front of the matte when it interacts with a hand (track the fingertip).
 - **B-roll** is planned at least once a minute of talking. Real screen captures stay still.
+
+### Animations, recap
+
+Vincent, 2 Dec 2026, on the 261201 recap. Shorts keep the T1 blur above.
+
+- **Behind the speaker.** The animation fills the frame behind the person talking, where the 16:9 picture has room. The speaker stays in front at full colour, cut out with the host matte. Never a card or a panel over the speaker.
+- **Layer order.** Room (blurred and dimmed while the animation plays), then the animation, then the matted speaker, then the name tag and the asterisk. The dim eases in and out, and the real room comes back when the beat ends.
+- **The first 30 to 60 seconds are animation-heavy**, so the viewer stays. Later beats are fewer, one per idea.
+- **Where there is no room behind a speaker** (a multi-box call layout), the animation sits on the shot without a dim and stays clear of the faces.
+- Keep the animation clear of the asterisk box. Words and figures on screen match what the speaker says at that moment.
 
 ## Transition
 
@@ -142,7 +152,7 @@ The layout below is the full-bleed layout Vincent asked for on the 261201 Shorts
 | Destination | Main channel. The clips channel is kept but not maintained. Every Short sets the full episode as its Related video and links it in the description once the episode is live |
 | Order | A plan and one layout example before any batch is recut |
 
-The edited-video asterisk is the red master, top right, at the 16:9 row of [placement](placement.md): 96 px at x1120 / y64 on 1280x720, 144 px at x1680 / y96 on 1920x1080 (2 Dec; was white on dark and black on light). Thumbnails keep their own colour rule in placement. A recap is an edited video even when its footage came from a livestream. There is no persistent watermark over screen shares.
+The edited-video asterisk is the white master, top right, at the 16:9 row of [placement](placement.md): 96 px at x1120 / y64 on 1280x720, 144 px at x1680 / y96 on 1920x1080 (Vincent, 2 Dec: Shorts are red, the recap is white; it replaces the red set earlier the same day and the older white on dark, black on light). Thumbnails keep their own colour rule in placement. A recap is an edited video even when its footage came from a livestream. There is no persistent watermark over screen shares.
 
 ## Tweet and X copy
 
@@ -212,6 +222,7 @@ Nothing in this section is a rule. The [14 Nov editing automation audit](../_adm
 
 ## Change log
 
+- 2026-12-02: recap asterisk and animations (Vincent, on the 261201 recap): the asterisk colour is set per format, red on Shorts and white on recaps and other 16:9 edited videos (the shared template entry below had made both red). Recap animations play behind the matted speaker instead of over a blurred shot, and the first 30 to 60 seconds carry the most. Shorts keep the T1 blur.
 - 2026-12-02: shared template (Vincent, on the 261201 Shorts and recap): one design template for Shorts and recaps, every value in the show repo's `editing/scripts/template.py`, imported by both pipelines. The pixel break is the only transition, at the opening and at chapter changes; raw hard cuts within an idea or speaker; the red slash is retired. Music is a flat -40 dB bed from 0 s, 0.4 s fade in, no ducking, per-piece start point (was about 28 dB under the voices, ducked). T1 cutaways blur the live shot (sigma 28), hard on and off, no dark layer. Slow push-in on long single-speaker runs in recaps (0.0035 a second, capped at 1.10), the one exception to no zoom on people. The 16:9 edited-video asterisk is the red master top right, 96 px at 1120 / 64 on 1280x720 (was white on dark, black on light). The Shorts asterisk stays top right at x820 / y460 in the full-bleed layout too, which reverses the top-left placement of the layout entry below. No title cards, no sweeps.
 - 2026-12-02: pixel opening (Vincent, on the 261201 Shorts): recaps and Shorts open on the background plate with the red asterisk and no text, then the existing pixel break (`pixel.py open`, wall style, 0.2 s hold, 0.5 s reveal) reveals the first shot. No title cards, no sweep transitions. Added as the second exception to hard cuts only. Pixel breaks between chapters were not decided here; the shared template entry above makes the break the chapter transition and retires the red slash.
 - 2026-12-02: Shorts layout (Vincent, on the 261201 Shorts): the active speaker fills the full 1080x1920 frame with no bands, hard cuts between speakers, captions on the video and the b-roll animation below the captions. Replaces the stacked two-host layout (12 Nov). The red asterisk sits top left (centre x108 / y460) in this layout (reversed the same day: top right at x820 / y460, see the shared template entry). Built by `editing/scripts/shorts/solo.py` in the show repo.
