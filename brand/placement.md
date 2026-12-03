@@ -19,7 +19,7 @@ Size and clearances are measured on the **whole 96×96 viewport**, transparent p
 
 | Format / canvas | Viewport | x / y | Top / right clearance | Width as % of frame |
 | --- | --- | --- | --- | --- |
-| 16:9 thumbnail, video, live scene, slate — 1280×720 | 96 | 1120 / 64 | 64 / 64 | 7.5% |
+| 16:9 thumbnail, video review proxy, live scene, slate — 1280×720 (video finals are 1920×1080, see [editing](editing.md)) | 96 | 1120 / 64 | 64 / 64 | 7.5% |
 | 16:9 — 1920×1080 | 144 | 1680 / 96 | 96 / 96 | 7.5% |
 | 16:9 — 3840×2160 | 288 | 3360 / 192 | 192 / 192 | 7.5% |
 | 9:16 Short cover — 1080×1920 | 120 | 880 / 345 (centre 940 / 405) | 345 / 80 | 11.1% |
