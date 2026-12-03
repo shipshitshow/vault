@@ -2,6 +2,9 @@
 
 Production foundation: natural source-led discussion by two founders using AI in their businesses; recorded/local demo fallback; Studio media separate from public GitHub text and examples. The [maintained brand kit](../brand/README.md) records October 15 identity updates and distinguishes working artwork from final production exports.
 
+- [Working rules for agents](agent-rules.md)
+- [Machines, files and account access](machines-and-access.md)
+- [Publishing copy and release package](publishing.md)
 - [Show preparation](show-preparation.md)
 - [Editing folders and handoff](editing-workflow.md)
 - [Packaging and branding](packaging-and-branding.md)

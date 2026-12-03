@@ -4,6 +4,8 @@ This is the one source of the edit rules for Ship Sh*t Show recaps, edited video
 
 Use [identity](identity.md), [tokens](tokens.json), [placement](placement.md) and [inventory](inventory.json) with the actual recording and project. This kit does not replace the selected editor, streaming tool or an existing approved motion project.
 
+How agents work with the owner (approvals, PRs, replies, models), where the files and accounts live and how copy is published are in [agent rules](../production/agent-rules.md), [machines and access](../production/machines-and-access.md) and [publishing](../production/publishing.md). They apply to every edit on this page.
+
 ## How this page is changed
 
 - Change a rule only when the owner asks. The owner tells Claude "change rule X to Y"; Claude edits that one line, adds a row to the change log at the bottom, opens a PR and merges it when CI is green. Nothing else changes a rule.
@@ -38,7 +40,7 @@ A gate is where Claude stops and shows the owner something before going on.
 6. **Motion.** Build each planned animation, matte the hosts, lay the graphics in the visible zones, measure coverage.
 7. **Sound.** Music bed, SFX, split edits, loudness.
 8. **Chapter 1 sample. Gate 2:** the owner reviews chapter 1 with music and motion before the rest is rendered. Skipped only when the owner has approved the same recipe earlier in the series.
-9. **Chapter review. Gate 2b:** the cut is split at its chapter boundaries into one 720p clip per chapter (`ch1-<slug>.mp4`, and so on). The owner reviews and gives notes chapter by chapter. A fix re-sends only the chapter clips it touches, plus any chapter a changed beat falls in. The full render waits until every chapter is approved.
+9. **Chapter review. Gate 2b:** the cut is split at its chapter boundaries into one 720p clip per chapter (`ch1-<slug>.mp4`, and so on). The owner reviews and gives notes chapter by chapter. Review starts with the intro. A fix re-sends only the chapter clips it touches, plus any chapter a changed beat falls in. The full render waits until every chapter is approved.
 10. **Full render and checks.** Probe, loudness, SAR and DAR, caption sync, filler at cut edges, subscribe asset and end screen.
 11. **Shorts.** Plan first: candidate takes with source ranges, and one layout example. **Gate 3: the owner approves the Shorts plan before a batch is cut.**
 12. **Final export sign-off. Gate 3b:** a named human watches and listens to the complete export and explicitly approves that revision before delivery. Record the reviewer, approval reference, timestamp and export SHA-256 in the delivery manifest. A changed export goes back through this gate.
@@ -139,7 +141,7 @@ The layout below is the full-bleed layout Vincent asked for on the 261201 Shorts
 
 | Element | Rule |
 | --- | --- |
-| Selection | One hot take or founder lesson. Never a feature walkthrough, product compliment or install demo (those can go to LinkedIn as they are). Host opinion stays phrased as opinion. A claim that belongs to a guest is held until they confirm it, with the reason in `HOLD.txt` |
+| Selection | One hot take or founder lesson that gives the viewer value (29 Oct). Never a feature walkthrough, product compliment or install demo (those can go to LinkedIn as they are). Spread the Shorts across different topics of the episode, at most about two on one story. Host opinion stays phrased as opinion, a lesson rather than a sales pitch. A claim that belongs to a guest is held until they confirm it, with the reason in `HOLD.txt` |
 | Open and length | Opens with the pixel opening (see Transition, 2 Dec): plate with the asterisk, then the pixel break, about 0.7 s in all. The take is in the first 2 seconds after it, strongest line pulled forward. Clean held ending of about 0.7 s after the last word. 45 to 90 seconds (14 Nov; was under 60). First line makes sense to a stranger: never start on "and", "but", "because", "that's why", "so" or an "it" with no subject |
 | Layout | Only the active speaker, full screen: a 9:16 window of their camera fills 1080x1920 (2 Dec). No black or charcoal band, no zoom, nobody cut in half. Hard cut when the speaker changes. Captions on the video (about y1180; about y1320 with the low-face override). The animation (b-roll card) sits below the captions, at 15% matte coverage or less |
 | Title | Reel and Short titles are 3 to 5 words, radical, never a full sentence (3 Dec). Title Case follows the recap title rule; the YouTube 100 character limit stays the hard ceiling |
@@ -201,7 +203,9 @@ New motion needs frame rate, duration, codec, alpha, transition-point and playba
 
 Media lives only in `~/content` on the Mac Studio (episodes in `brands/shipshitshow/projects/`, shared assets in `brands/shipshitshow/_assets/`, experiments in `_labs/shipshitshow/`). One copy of everything; no archive or backup copies in other places. Thumbnail masters live on S3 under `masters/{livestreams,videos,shorts}/<id>/`. Native projects, recordings and large renders stay out of the repos. Clean up temp files, scratch clones and worktrees. Record kit revision, logo hash, fonts, caption style and approved deviations with the edit.
 
-Vincent cannot play local files in the app: every render goes into the thread as a playable 720p copy (under 90 MB) or a private artifact, per chapter for the long video.
+Vincent cannot play local files in the app: every render goes into the thread as a playable 720p copy (under 90 MB) or a private artifact, per chapter for the long video. An agent never loads rendered images or video frames into its own context to inspect them; it checks renders with probes and the checks listed on this page.
+
+Validate one piece before the batch: one Short, one slice or one chapter first, then the rest, then save the process here so the next episode is fast. Show test clips before a full render. Do not redesign an approved element; fine-tune only what the owner names (2 Dec).
 
 Follow [editing handoff](../production/editing-workflow.md), [overlay](https://github.com/shipshitshow/skills/tree/master/overlays), [dialogue](https://github.com/shipshitshow/skills/tree/master/dialogue), [recap](https://github.com/shipshitshow/skills/tree/master/recap) and [library](https://github.com/shipshitshow/skills/tree/master/library) contracts.
 
@@ -233,6 +237,7 @@ Nothing in this section is a rule. The [14 Nov editing automation audit](../_adm
 
 ## Change log
 
+- 2026-12-03: agent rules export (Vincent, via the coordinator). The standing rules held in one Claude account's project memory now live in the vault: [agent rules](../production/agent-rules.md), [machines and access](../production/machines-and-access.md), [publishing](../production/publishing.md) and the root `AGENTS.md`. On this page: Shorts selection (value first, spread across topics, at most about two on one story), chapter review starts with the intro, agents never load rendered images into context, and validate one piece before a batch. No existing rule changed.
 - 2026-12-03: episode folder, Reel titles and copy (Vincent, via the coordinator): the episode folder is `episode.json`, `project.md`, `raw/`, `final/` and `work/`, with `work/versions` purged after publish; it applies from the next episode and the current one is untouched (pipeline step 1; the scripts do not build it yet, see Known gaps). Reel and Short titles are 3 to 5 words, radical, never a full sentence (Shorts table). New Article and post copy section: assertive and attributed, no "unverified" hedging. Finals always 1920x1080 and 720p for review only were already recorded above; a note in placement marks its 1280x720 row as the review and thumbnail size.
 - 2026-12-03: final resolution (Vincent, on the 261201 recap): review slices and chapter clips stay 720p; every final export is always 1920x1080 and nothing 720p is uploaded. Build scripts take the size from one setting and fail a final that is not 1920x1080 (proposed in the show repo's edit asset audit, not yet built).
 - 2026-12-02: recap asterisk and animations (Vincent, on the 261201 recap): the asterisk colour is set per format, red on Shorts and white on recaps and other 16:9 edited videos (the shared template entry below had made both red). Recap animations play behind the matted speaker instead of over a blurred shot, and the first 30 to 60 seconds carry the most. Shorts keep the T1 blur.

@@ -4,6 +4,7 @@ Public episode transcripts, notes and resources for [the main show](https://www.
 
 ## Start here
 
+- **Agents: read [AGENTS.md](AGENTS.md) first.** The standing rules from the owner (working rules, machines and access, editing, publishing) live in this repo, not in any assistant's memory.
 - [Production handbook](production/index.md): source-led shows, editing folders, packaging and public handoff.
 - [Upload catalog](catalog.json) and [coverage ledger](_admin/data/youtube-coverage.csv).
 - [Main-channel livestreams](shipshitshow/Livestreams/_Index.md), [edited videos](shipshitshow/Videos/_Index.md), [main-channel Shorts](shipshitshow/Shorts/_Index.md) and [clips-channel Shorts](shipshitshowclips/Shorts/_Index.md).
