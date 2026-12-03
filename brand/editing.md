@@ -17,7 +17,7 @@ Input: the raw livestream recording (one composited 1080p stream, no separate ca
 
 | Deliverable | Spec |
 | --- | --- |
-| Recap video | About 10 minutes by default. Longer (15 to 20) is fine when the story holds; length never beats storytelling (13 Nov). 1080p60 master plus a 720p review proxy |
+| Recap video | About 10 minutes by default. Longer (15 to 20) is fine when the story holds; length never beats storytelling (13 Nov). 1080p60 master plus a 720p review proxy. Finals are always 1920x1080; 720p is for review clips only and is never uploaded (3 Dec) |
 | Chapters, captions, description, tags | From the final timeline, never the full-stream clock |
 | 5 Shorts | 9:16, 45 to 90 s each (14 Nov), with covers, titles and descriptions |
 | Title | About 45 characters at most, short and radical, in Title Case: every word capitalised (13 Nov). No "[LIVE]" |
@@ -222,6 +222,7 @@ Nothing in this section is a rule. The [14 Nov editing automation audit](../_adm
 
 ## Change log
 
+- 2026-12-03: final resolution (Vincent, on the 261201 recap): review slices and chapter clips stay 720p; every final export is always 1920x1080 and nothing 720p is uploaded. Build scripts take the size from one setting and fail a final that is not 1920x1080 (proposed in the show repo's edit asset audit, not yet built).
 - 2026-12-02: recap asterisk and animations (Vincent, on the 261201 recap): the asterisk colour is set per format, red on Shorts and white on recaps and other 16:9 edited videos (the shared template entry below had made both red). Recap animations play behind the matted speaker instead of over a blurred shot, and the first 30 to 60 seconds carry the most. Shorts keep the T1 blur.
 - 2026-12-02: shared template (Vincent, on the 261201 Shorts and recap): one design template for Shorts and recaps, every value in the show repo's `editing/scripts/template.py`, imported by both pipelines. The pixel break is the only transition, at the opening and at chapter changes; raw hard cuts within an idea or speaker; the red slash is retired. Music is a flat -40 dB bed from 0 s, 0.4 s fade in, no ducking, per-piece start point (was about 28 dB under the voices, ducked). T1 cutaways blur the live shot (sigma 28), hard on and off, no dark layer. Slow push-in on long single-speaker runs in recaps (0.0035 a second, capped at 1.10), the one exception to no zoom on people. The 16:9 edited-video asterisk is the red master top right, 96 px at 1120 / 64 on 1280x720 (was white on dark, black on light). The Shorts asterisk stays top right at x820 / y460 in the full-bleed layout too, which reverses the top-left placement of the layout entry below. No title cards, no sweeps.
 - 2026-12-02: pixel opening (Vincent, on the 261201 Shorts): recaps and Shorts open on the background plate with the red asterisk and no text, then the existing pixel break (`pixel.py open`, wall style, 0.2 s hold, 0.5 s reveal) reveals the first shot. No title cards, no sweep transitions. Added as the second exception to hard cuts only. Pixel breaks between chapters were not decided here; the shared template entry above makes the break the chapter transition and retires the red slash.
