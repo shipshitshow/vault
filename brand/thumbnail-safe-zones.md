@@ -28,7 +28,7 @@ The thumbnail help does **not** specify a universal numeric safe rectangle for o
 
 ## Composition and export checks
 
-[YouTube’s thumbnail/title tips](https://support.google.com/youtube/answer/12340300?hl=en) favor simple compositions, relevant recognizable imagery, readable text when used, and strong color/composition without clutter. For this show, lead with the topic, keep hosts out of thumbnails, and honor an episode’s no-text direction. A familiar subject plus one clear action should survive feed size; preserve factual source/title alignment.
+[YouTube’s thumbnail/title tips](https://support.google.com/youtube/answer/12340300?hl=en) favor simple compositions, relevant recognizable imagery, readable text when used, and strong color/composition without clutter. For this show, lead with the topic, put both hosts at the edges (see [applications](applications.md)), and keep long-form thumbnails free of title text. A familiar subject plus one clear action should survive feed size; preserve factual source/title alignment.
 
 1. Compose independently for 16:9 and 9:16; do not crop a finished landscape signature into a Short.
 2. Keep the whole mark within its template, with the clearances in the table. Maintain exact geometry and red/white contrast.
