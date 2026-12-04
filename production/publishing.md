@@ -5,7 +5,10 @@ How titles, captions, descriptions, posts and the release package are written an
 ## Titles
 
 - Long video and livestream: about 45 characters at most, radical, Title Case (every word capitalised), no "[LIVE]" (13 Nov, 16 Nov).
-- YouTube Short titles are short and direct in the same way, Title Case (3 Dec). The YouTube 100 character limit is only the hard ceiling.
+- YouTube Short titles follow the same rule as Reels: 3 to 5 words, radical, Title Case (3 Dec, 4 Dec). The YouTube 100 character limit is only the hard ceiling.
+- Voice (25 Nov): write the title as the take in a host's own words, blunt and short, often first person, a named product or group as the subject, an "!" is fine. Offer it straight, not three softer options, and fix only typos in a title Vincent wrote. Never use editorial framings ("Your New Job:"). Keep a product name even when the title runs long.
+- Never overwrite a title or any metadata Vincent edited on YouTube: run `youtube:sync` and read the "since the last snapshot" diff first.
+- YouTube tags are limited to 500 characters and a tag with a space counts as if quoted: build the list to about 480.
 - Instagram Reel title: 3 to 5 words, not a full sentence, built on a radical fact, followed by the 3 hashtags. Vincent called two-paragraph Reel captions "way too long" on 3 Dec. Approved as the model: "My Mac Mini Tests Nightly", "AI Can't Fix Bad Taste", "Middle Management Is Next", "Full Automation Equals Average", "Faster Means Invoice Less", "One Person Replaces Five Managers", "SEO: Four People Became One", "AI Makes Employees Lazier".
 - Vincent validates the list of Short titles before anything is published.
 - Before a title, number or claim is used, check it against the episode transcript. Phrase a guest's claim as the guest's, never as fact. Do not credit a line to the wrong speaker.
@@ -38,7 +41,7 @@ Spread the Shorts across the day, for example the first at 4 pm CET and then one
 
 ## Channels
 
-Where each channel is published from, and which account, is in [machines and access](machines-and-access.md#social-accounts-and-routes). In short: YouTube through the repo scripts, X and Instagram through Genfeed, LinkedIn natively by Vincent.
+Where each channel is published from, and which account, is in [machines and access](machines-and-access.md#social-accounts-and-routes). In short: YouTube through the repo scripts; X, Instagram and the LinkedIn post or article through Genfeed. The video never goes to Genfeed.
 
 ## Topic performance
 
@@ -50,4 +53,5 @@ Business and operator use and head-to-head comparisons perform best; pure model 
 
 ## Change log
 
+- 2026-12-04: Short titles are 3 to 5 words like Reels; title voice, tag limit and the no-overwrite rule added from project memory; LinkedIn goes through Genfeed as a post or article, never the video (Vincent).
 - 2026-12-03: first version, exported from project memory (Vincent, via the coordinator).

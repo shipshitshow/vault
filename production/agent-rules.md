@@ -17,6 +17,7 @@ Each rule carries its date. A rule without a date is a default, not a decision. 
 - Auto-merge: once CI is green and the PR is mergeable, squash-merge it yourself and say so in one line. Never ask Vincent to review, never ask "say merge". A red CI is yours to fix first (10 Nov).
 - Run tests and typechecks on the Mac Studio, never the MacBook. If the Studio is offline, say so and rely on CI.
 - Do not touch worktrees or branches owned by Codex or Grok unless asked. A handoff to Codex gets a comment on the GitHub issue: what was verified, what was not, next steps.
+- Never merge or run anything that touches production data or writes live to YouTube without Vincent's own typed OK naming the change. Read-only production reads (the Lab data, Redis through a read-only token, CDN or YouTube GETs) never need an OK (6 Nov).
 - Cut a release only when every in-scope PR is merged, threads are done and `master` CI is green. Seed and one-off scripts run only when Vincent triggers them.
 
 ## How to work with Vincent
@@ -26,6 +27,7 @@ Each rule carries its date. A rule without a date is a default, not a decision. 
 - Questions: one short decision per card, asked once, through the decision-card (ask-question) tool of the harness, never in prose, not even at the end of a status message. In a threaded setup the thread sends the question to the coordinator, who asks in the main project chat.
 - Do the work yourself: config, merging green PRs, cleanup, metadata, drafts, and the web-only YouTube Studio steps. Hand Vincent only what truly needs his hands (recording, going live, account logins, an approval only he can give), with the exact command or link.
 - Never ask him to redo auth or setup he already did. Check first. Never ask him for keys: use the existing env files ([machines and access](machines-and-access.md)).
+- Check state yourself before asking: the Studio, its Trash, a file, a connected browser. Never ask Vincent to look in Finder or pick a browser. Never print a secret, never put Vincent's email address in a command on his Macs (the privacy plugin blocks it), and no Vercel CLI without his OK.
 - Use the CLI (`gh`, `yt-dlp`, the repo scripts) instead of the browser or computer use for any service that has one.
 - Nothing public on YouTube, X, LinkedIn, Instagram or newsletters without his OK on a card. Upload private first; only draft posts.
 - Vincent cannot play local files in the Claude app. Share every render as a playable 720p copy (under 90 MB), per chapter for the long video, or as a private artifact. Never load rendered images or video frames into your own context to look at them.
@@ -34,9 +36,16 @@ Each rule carries its date. A rule without a date is a default, not a decision. 
 - Automation goal (3 Dec): episodes processed far more by agents, with every rule locked in the vault. Shows need more radical takes so the Shorts are stronger. Polish the assets a bit more each week, and prefer outside-library, free or AI-made assets over redrawing animation from scratch.
 - Every recap and Shorts batch follows the gates in [brand/editing.md](../brand/editing.md#pipeline-and-gates). Send a plan with candidate takes and source ranges, and one layout example, before a batch is cut.
 
+## Publishing and live writes
+
+- Never publish anything. "Upload" means a private or unlisted upload, with no publish time and no public flag (25 Nov). Unlisted lets Vincent share the link. Releases are scheduled, never "public now", and only after Vincent has validated the finished video and named the schedule.
+- Agents may prepare metadata with the repo scripts (dry run first, backup before `--apply`), set Related video in Studio and schedule after the OK. Every live YouTube write needs Vincent's own typed message naming the change; a bare "Go" is refused by the Studio session (6 Nov, 4 Dec).
+- Never touch the visibility, schedule or title of a video Vincent set by hand.
+
 ## Threads, sessions and status
 
 - One thread per area: one Shorts thread per episode, one recap thread, one thumbnail thread. Never split an area across parallel threads. Resolve a thread when its work is done (12 Nov, 2 Dec). Editing stays in the show project; there is no separate editing project (2 Dec).
+- One thread per stream for pre-stream work: "<Guest> stream: Pre-stream" holds all of a livestream's preparation (17 Nov).
 - Thread and session titles are "Area: Topic", one to three words each side, no verbs, no issue or PR numbers. Area is the customer, product area or partner. Refactoring threads are "components: X". Examples: "Admin: Activities", "Release: 0.2.29", "Audit: Handoff".
 - `/roundup`, "roundup" or "status" in the main chat: the coordinator answers in the main chat itself and starts no thread. It reads the live thread list first, never from memory or earlier replies. One line for every unresolved thread, idle ones included, none omitted and none resolved: thread link · status (waiting on Vincent | working | waiting on CI | idle) · what it is waiting on or just did, 15 words at most. Waiting on Vincent first. Leave out threads titled `/roundup`. No intro, no outro. A thread Vincent started with `/roundup` posts the list in the main chat, leaves itself out, then resolves itself.
 
@@ -48,4 +57,5 @@ Each rule carries its date. A rule without a date is a default, not a decision. 
 
 ## Change log
 
+- 2026-12-04: memory and vault sync (Vincent, via the coordinator). New Publishing and live writes section; merge and read-only exceptions; one pre-stream thread per stream; check state yourself. Rules from the memory side that the vault lacked, added as written there. Parallel threads confirmed out: one thread per area.
 - 2026-12-03: first version, exported from the project memory and project instructions of one Claude account so any agent or account can work from the vault (Vincent, via the coordinator).

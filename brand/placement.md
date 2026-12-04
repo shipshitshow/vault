@@ -23,9 +23,9 @@ Size and clearances are measured on the **whole 96×96 viewport**, transparent p
 | 16:9 — 1920×1080 | 144 | 1680 / 96 | 96 / 96 | 7.5% |
 | 16:9 — 3840×2160 | 288 | 3360 / 192 | 192 / 192 | 7.5% |
 | 9:16 Short cover — 1080×1920 | 120 | 880 / 345 (centre 940 / 405) | 345 / 80 | 11.1% |
-| 9:16 Short video — 1080×1920 | 120 | 880 / 230 (centre 940 / 290) | 230 / 80 | 11.1% |
+| 9:16 Short video — 1080×1920 | 120 | 760 / 400 (centre 820 / 460) | 400 / 200 | 11.1% |
 | 9:16 Short cover — 2160×3840 | 240 | 1760 / 690 | 690 / 160 | 11.1% |
-| 9:16 Short video — 2160×3840 | 240 | 1760 / 460 | 460 / 160 | 11.1% |
+| 9:16 Short video — 2160×3840 | 240 | 1520 / 800 (centre 1640 / 920) | 800 / 400 | 11.1% |
 
 Clearances are 5% of frame width on the left/right edge in 16:9. In 9:16 the Short cover and the Short video use the same red master at 120 px (owner decision, 5 Nov 2026). Since 7 Nov 2026 the cover mark sits lower, at y345 (centre y405), because the Shorts grid and other surfaces crop the top of the cover and the mark at y230 was partly cut off; the Short video mark was moved separately on 15 Nov 2026 (see the Short video section below). The 1920×1080 row is exactly 1.5× the 1280×720 row; any other 16:9 size scales the same way.
 
@@ -39,7 +39,7 @@ Note, 2 Dec 2026: the Frame row below is superseded by the full-bleed layout the
 
 | Element (1080×1920) | Locked value |
 | --- | --- |
-| Asterisk | [Red master](assets/asterisk-red.svg), unmodified, 120×120 viewport centred at x820 / y460 (x760, y400; clearance 400 top, 200 right), inside the graphics safe box. Since 15 Nov 2026 (was centred x940 / y290: under the header chips and clipped by the right edge on a phone). Exception: the full-bleed layout puts it top left, centred x108 / y460 (box x48-168, y400-520), since 2 Dec 2026, see [editing](editing.md). Never moved or resized per Short |
+| Asterisk | [Red master](assets/asterisk-red.svg), unmodified, 120×120 viewport centred at x820 / y460 (x760, y400; clearance 400 top, 200 right), inside the graphics safe box. Since 15 Nov 2026 (was centred x940 / y290: under the header chips and clipped by the right edge on a phone). The same position in the full-bleed layout (confirmed 2 Dec 2026; the top-left placement tried earlier that day was reversed), see [editing](editing.md). Never moved or resized per Short |
 | Frame | The speaker fills the whole 9:16 frame (static cam crop, no blur, tile or bars). No title text |
 | Captions | White, bold uppercase, spoken word in #E83B3B, at most 3 words a chunk. Full-frame Shorts: centred at x468 and y1056 (about 55% down), at most 780 px wide. Full-bleed layout (2 Dec 2026): same x and width, at y1180 (y1320 with the low-face override, below y1248, see [editing](editing.md)). Stacked layout: same x and width, on the seam at y960. Inside x48-888 / y288-1248 (Google's universal ad safe zones reserve 48 left, 192 right, 288 top, 672 bottom). Since 15 Nov 2026 (was y1480, about 920 px wide) |
 | Bottom clear | Nothing below y1248 (was y1570) |

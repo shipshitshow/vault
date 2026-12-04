@@ -57,6 +57,8 @@ Media is not in any repo. It lives only on the Studio in `~/content` (13 Nov: al
   - Test & compare for thumbnails and titles is also Studio-only.
 - Thumbnails: `i.ytimg.com/vi/<id>/maxresdefault.jpg` is the uploaded custom thumbnail (for a Short, the 9:16 cover centred in a 16:9 frame). `oar2.jpg` is YouTube's automatic vertical frame, not the cover; auditing covers from it gives wrong results.
 - YouTube Analytics API: views, watch time, average view, `audienceWatchRatio` retention curves and traffic sources work. Impressions and click-through rate do not: they exist only in the Reporting API reach reports (`video_thumbnail_impressions`, `video_thumbnail_impressions_ctr`) or a Studio export. Live concurrent-viewer queries are rejected.
+- YouTube allows about 23 thumbnail uploads per channel before answering 429 `uploadRateLimitExceeded`. After one, wait about 24 hours and try a single upload first, then go in batches of 10 with a pause.
+- CDN and S3 writes use the Studio's `genfeedai` AWS profile; the `shipshitdev` profile is read-only on the bucket.
 - The channel inventory at `apps/app/data/youtube/channel-inventory.json` covers the main channel only. List the clips channel separately.
 - YouTube auto-caption VTT has a whitespace-only line after each cue's timestamp line. Parse by the `-->` line, not by blank-line blocks, or the first caption line is dropped.
 
@@ -68,10 +70,11 @@ Media is not in any repo. It lives only on the Studio in `~/content` (13 Nov: al
 
 - **X.** @shipshitdev is the show account. No agent posts from the show app (its scopes are read-only), and the Studio's browser is not signed in to @shipshitdev. Draft posts only; Vincent schedules the tweet himself.
 - **Instagram and X publishing** go through Genfeed: the `shipshitdev` organization, `shipshitshow` brand, which has Instagram @shipshitdev and X @shipshitdev connected (2 Dec). Do not move or reconnect them and do not ask again. Genfeed's "AI-generated" label defaults on; turn it off for real footage. Shorts also go out as Instagram Reels.
-- **LinkedIn.** The long video goes on Vincent's personal LinkedIn natively with burned-in captions. Never upload it to Genfeed (too large). Genfeed holds only the text post or article drafts (3 Dec).
+- **LinkedIn (4 Dec).** The video itself never goes to Genfeed (too large) and is not uploaded to LinkedIn. The agent writes the post or article that pushes the video, with the YouTube link, and publishes or schedules it through Genfeed under Vincent's own brand once he OKs it on a card.
 - **Articles** are produced in a separate Genfeed session with a `HANDOFF-GENFEED.md` in the article folder (3 Dec).
 - Nothing is published or scheduled on any of these without Vincent's OK on a card ([working rules](agent-rules.md)).
 
 ## Change log
 
+- 2026-12-04: LinkedIn route changed (Vincent): the post or article goes through Genfeed, never the video. Added the thumbnail upload rate limit and the CDN write profile.
 - 2026-12-03: first version, exported from project memory (Vincent, via the coordinator). Environment ids, hostnames, account ids and credentials are deliberately left out: ask Vincent.
