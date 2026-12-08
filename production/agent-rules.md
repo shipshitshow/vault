@@ -57,5 +57,6 @@ Each rule carries its date. A rule without a date is a default, not a decision. 
 
 ## Change log
 
+- 2026-12-08: Claude memory notes now live in [memory/](../memory/README.md); agents read them after these rules (Vincent, via the coordinator).
 - 2026-12-04: memory and vault sync (Vincent, via the coordinator). New Publishing and live writes section; merge and read-only exceptions; one pre-stream thread per stream; check state yourself. Rules from the memory side that the vault lacked, added as written there. Parallel threads confirmed out: one thread per area.
 - 2026-12-03: first version, exported from the project memory and project instructions of one Claude account so any agent or account can work from the vault (Vincent, via the coordinator).
