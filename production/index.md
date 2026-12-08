@@ -4,6 +4,7 @@ Production foundation: natural source-led discussion by two founders using AI in
 
 - [Working rules for agents](agent-rules.md)
 - [Machines, files and account access](machines-and-access.md)
+- [Agent memory](../memory/README.md)
 - [Publishing copy and release package](publishing.md)
 - [Show preparation](show-preparation.md)
 - [Editing folders and handoff](editing-workflow.md)

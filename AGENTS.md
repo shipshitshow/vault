@@ -12,7 +12,8 @@ Main channel: https://www.youtube.com/@ShipShitShow. Clips: https://www.youtube.
 4. [Publishing copy and release package](production/publishing.md): titles, Reel captions, description, tweet, schedule.
 5. [Brand kit](brand/README.md) and [applications](brand/applications.md): identity, colors, asterisk placement, thumbnails and covers.
 6. [Production handbook](production/index.md): show preparation, packaging, editing handoff, transcript archive.
-7. Show repo: `CLAUDE.md` and `docs/show-prep/` hold build values, script names and the app. They point back here for the rules.
+7. [Agent memory](memory/README.md): Vincent's lessons and gotchas that are not rules. The rules above win over any note.
+8. Show repo: `CLAUDE.md` and `docs/show-prep/` hold build values, script names and the app. They point back here for the rules.
 
 ## The rules you will hit first
 
