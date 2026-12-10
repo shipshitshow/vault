@@ -15,7 +15,7 @@ Each rule carries its date. A rule without a date is a default, not a decision. 
 - Branch from the default branch (`master`) and open PRs against it. Keep `master` flat. Delete superseded branches. Clean up temp files, worktrees and scratch clones (26 Oct, 10 Nov).
 - Leave the `Co-Authored-By` trailer out of commits (26 Oct).
 - Auto-merge: once CI is green and the PR is mergeable, squash-merge it yourself and say so in one line. Never ask Vincent to review, never ask "say merge". A red CI is yours to fix first (10 Nov).
-- Run tests and typechecks on the Mac Studio, never the MacBook. If the Studio is offline, say so and rely on CI.
+- Run tests and typechecks on the Mac Studio, never the MacBook. If the Studio is still unreachable after a fresh check (a new Remote Control session, a probe), say so and rely on CI; a dropped session alone is not an offline Studio, so never tell Vincent it is offline from that (8 Dec, see [ops reference](../memory/ops-reference.md)).
 - Do not touch worktrees or branches owned by Codex or Grok unless asked. A handoff to Codex gets a comment on the GitHub issue: what was verified, what was not, next steps.
 - Never merge or run anything that touches production data or writes live to YouTube without Vincent's own typed OK naming the change. Read-only production reads (the Lab data, Redis through a read-only token, CDN or YouTube GETs) never need an OK (6 Nov).
 - Cut a release only when every in-scope PR is merged, threads are done and `master` CI is green. Seed and one-off scripts run only when Vincent triggers them.
@@ -27,6 +27,7 @@ Each rule carries its date. A rule without a date is a default, not a decision. 
 - Questions: one short decision per card, asked once, through the decision-card (ask-question) tool of the harness, never in prose, not even at the end of a status message. In a threaded setup the thread sends the question to the coordinator, who asks in the main project chat.
 - Do the work yourself: config, merging green PRs, cleanup, metadata, drafts, and the web-only YouTube Studio steps. Hand Vincent only what truly needs his hands (recording, going live, account logins, an approval only he can give), with the exact command or link.
 - Never ask him to redo auth or setup he already did. Check first. Never ask him for keys: use the existing env files ([machines and access](machines-and-access.md)).
+- Before reporting or asking about any post's status, read the live Genfeed production data and the live platform. Never relay an older thread message as the current state (Vincent, 8 Dec).
 - Check state yourself before asking: the Studio, its Trash, a file, a connected browser. Never ask Vincent to look in Finder or pick a browser. Never print a secret, never put Vincent's email address in a command on his Macs (the privacy plugin blocks it), and no Vercel CLI without his OK.
 - Use the CLI (`gh`, `yt-dlp`, the repo scripts) instead of the browser or computer use for any service that has one.
 - Nothing public on YouTube, X, LinkedIn, Instagram or newsletters without his OK on a card. Upload private first; only draft posts.
@@ -57,6 +58,7 @@ Each rule carries its date. A rule without a date is a default, not a decision. 
 
 ## Change log
 
+- 2026-12-10: settings audit against the project memory (Vincent, via the coordinator). "Studio offline" now needs a fresh check first, matching the ops note; added the live-Genfeed-data rule that sat only in project memory (8 Dec).
 - 2026-12-08: Claude memory notes now live in [memory/](../memory/README.md); agents read them after these rules (Vincent, via the coordinator).
 - 2026-12-04: memory and vault sync (Vincent, via the coordinator). New Publishing and live writes section; merge and read-only exceptions; one pre-stream thread per stream; check state yourself. Rules from the memory side that the vault lacked, added as written there. Parallel threads confirmed out: one thread per area.
 - 2026-12-03: first version, exported from the project memory and project instructions of one Claude account so any agent or account can work from the vault (Vincent, via the coordinator).
