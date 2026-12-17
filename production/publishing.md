@@ -33,7 +33,7 @@ Chapters come from the final timeline, never the full-stream clock. Link the ful
 
 ## Release package per episode
 
-Final video, title, three thumbnails, the Shorts, an X copy with captions burned in (X Premium, no size cap, full quality) and a drafted tweet. Vincent schedules the tweet himself. The long YouTube video has no burned-in captions (YouTube gets an SRT track), so the X copy is its own render in the episode folder (13 Nov). The long video goes at 5 pm, with the Shorts spread around it (3 Dec). Put the YouTube link in the first reply to the tweet.
+Final video, title, three thumbnails, the Shorts, an X copy with captions burned in (X Premium, no size cap, full quality) and a drafted tweet. Follow the [native recap checklist](../brand/editing.md#tweet-and-x-copy). Vincent schedules the tweet himself on @shipshitdev. Once he confirms, mark it scheduled and skip Genfeed. The long YouTube video has no burned-in captions (YouTube gets an SRT track), so the X copy is its own render in the episode folder (13 Nov). The long video goes at 5 pm, with the Shorts spread around it (3 Dec). Put the YouTube link in the first reply to the tweet.
 
 ## Short scheduling
 
@@ -41,7 +41,7 @@ Spread the Shorts across the day, for example the first at 4 pm CET and then one
 
 ## Channels
 
-Where each channel is published from, and which account, is in [machines and access](machines-and-access.md#social-accounts-and-routes). In short: YouTube through the repo scripts; X, Instagram and the LinkedIn post or article through Genfeed. The video never goes to Genfeed.
+Where each channel is published from, and which account, is in [machines and access](machines-and-access.md#social-accounts-and-routes). In short: YouTube through the repo scripts; Instagram, the LinkedIn post or article and ordinary X posts through Genfeed. Recap video tweets go directly through X. The video never goes to Genfeed.
 
 ## Topic performance
 
@@ -53,5 +53,6 @@ Business and operator use and head-to-head comparisons perform best; pure model 
 
 ## Change log
 
+- 2026-12-17 — Distinguished native X recap uploads from ordinary Genfeed posts.
 - 2026-12-04: Short titles are 3 to 5 words like Reels; title voice, tag limit and the no-overwrite rule added from project memory; LinkedIn goes through Genfeed as a post or article, never the video (Vincent).
 - 2026-12-03: first version, exported from project memory (Vincent, via the coordinator).
