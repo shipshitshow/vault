@@ -7,6 +7,7 @@ Production foundation: natural source-led discussion by two founders using AI in
 - [Agent memory](../memory/README.md)
 - [Publishing copy and release package](publishing.md)
 - [Show preparation](show-preparation.md)
+- [OBS live broadcast](obs-broadcast.md)
 - [Editing folders and handoff](editing-workflow.md)
 - [Packaging and branding](packaging-and-branding.md)
 - [Show brand kit](../brand/README.md)
