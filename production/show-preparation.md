@@ -35,6 +35,19 @@ Planned automation, not built yet:
 
 - After the stream, an automated pass reports which planned Shorts were actually said. The ranking half exists: `editing/scripts/takes/pick.py` in the show repo ranks candidate takes from the transcript.
 
+## Explaining an idea on air
+
+When a segment explains something (Vincent, 28 Dec 2026), the board carries a short path the hosts can follow in their own words, 1 to 4 minutes long. It is cues, never a script:
+
+1. The question, and why it matters to the viewer.
+2. One everyday comparison that makes the idea clear. Come back to it at the end.
+3. How it works, one step at a time, each step leading to the next.
+4. The best proof: a source, a result or a before and after, ready to show.
+5. The strongest objection. A host raises it only if they hold it; otherwise it is read out as the viewer's question.
+6. What the viewer should do or think now, and what is still uncertain.
+
+This also gives the recap a complete argument to cut from. See the story rule in [editing](../brand/editing.md#recaps-and-edited-videos-169).
+
 ## Review the execution
 
 Record actual timings, unexpected tangents, demo result and unclear transitions. Compare like-for-like live and replay retention, average view duration, concurrent/return viewers, impressions, CTR and traffic. Inspect dips around setup, ads and transitions. Public cumulative views alone cannot identify a cause.
