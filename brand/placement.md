@@ -6,7 +6,7 @@ This is the single lookup for where the six-arm asterisk goes, how big it is, an
 
 | Use | File | Colour |
 | --- | --- | --- |
-| Edited video, on the picture (recaps and every other 16:9 edit, since 2 Dec 2026) | [assets/asterisk-white.svg](assets/asterisk-white.svg) | #FFFFFF, on every shot |
+| Edited video, on the picture (the edited episode and every other 16:9 edit, since 2 Dec 2026) | [assets/asterisk-white.svg](assets/asterisk-white.svg) | #FFFFFF, on every shot |
 | Edited video and clip thumbnails | [assets/asterisk-white.svg](assets/asterisk-white.svg) | #FFFFFF on dark artwork |
 | Thumbnail on light artwork (edited video and clips) | [assets/asterisk-black.svg](assets/asterisk-black.svg) | #0D0D0D |
 | Livestream (thumbnail, scene, slate); Short video and Short cover | [assets/asterisk-red.svg](assets/asterisk-red.svg) | #E83B3B |
@@ -48,11 +48,15 @@ Note, 2 Dec 2026: the Frame row below is superseded by the full-bleed layout the
 
 If the asterisk hides the subject, move the crop, not the mark.
 
+## Edited-episode thumbnail
+
+One approved exception to the top-right spot (owner, 29 Dec 2026): on a [green set thumbnail](applications.md#thumbnails-and-social) the white mark, still 96 px on 1280×720, sits at the right end of the title's first line, because Mitchell's head fills the usual spot. The video itself keeps the mark top right.
+
 ## 16:9 video
 
 Edited video, livestream scenes and slates use the 16:9 rows. Captions and lower thirds stay left of and below the mark so it is never covered; verify against the actual camera and caption positions. Names are small, and edited video carries no topic label.
 
-- **Colour follows the video the image belongs to, not the source it was cut from.** A recap or other edited video carries the white master top right; Shorts carry the red one (owner, 2 Dec 2026, shared template in [editing](editing.md)). Its thumbnail is white on dark (black on light), even when the footage came from a livestream. Only a thumbnail, scene or slate of an actual livestream is red. The one exception is Shorts: the Short video and its cover both use the red master.
+- **Colour follows the video the image belongs to, not the source it was cut from.** An edited episode or other edited video carries the white master top right; Shorts carry the red one (owner, 2 Dec 2026, shared template in [editing](editing.md)). Its thumbnail is white on dark (black on light), even when the footage came from a livestream. Only a thumbnail, scene or slate of an actual livestream is red. The one exception is Shorts: the Short video and its cover both use the red master.
 - **Safe zone (owner, 14 Nov 2026).** Keep text, captions and readable UI inside the same 5% margin on every edge (96 px at 1920×1080) and clear of the mark's box (x1680 to 1824, y96 to 240 at 1920×1080) wherever the mark appears. Full-frame b-roll may fill the frame; its subject stays inside the margin. Scale uniformly for other sizes.
 - **Screen shares: product UI wins.** There is no persistent corner watermark on edited video. The mark appears on thumbnails, slates and host scenes. If a scene template carries it over a screen share, use the same corner only when it covers no readable product text or UI; otherwise leave it out of that scene rather than moving it. (Owner, 14 Nov 2026.)
 

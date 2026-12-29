@@ -14,7 +14,17 @@ Read [identity](identity.md), [tokens](tokens.json) and [inventory](inventory.js
 
 ## Thumbnails and social
 
-Use the actual episode or final edit for claims. The video title and art must promise the same truthful answer. **Hosts at the edges, topic in the middle, no title text** (owner decisions, 11 to 13 November 2026; this replaces the 26 October 2026 "topic first, no host faces" rule).
+Use the actual episode or final edit for claims. The video title and art must promise the same truthful answer. **Edited episodes use the green set** (owner, 29 Dec 2026):
+
+- **Set.** Both hosts together in one podcast room, one continuous photograph: a plain matte deep-green wall, a low light-oak shelf with a few books, one plant and one round warm lamp in the bottom third, and two podcast microphones low on a wooden table. No headsets or earphones. Full natural colour, never black and white.
+- **Hosts.** Vincent at the far left edge and Mitchell at the far right edge, turned three-quarters toward each other, same head size and eye level. Light clothes that stand out from the wall: Vincent in cream, Mitchell in light grey. Expressions change with each topic.
+- **Title in the middle.** Two to four words in heavy condensed white capitals, one word per line, set directly on the bare wall between the faces. No board, box, shadow, outline or dark gradient behind it. It covers no face. The title is set by script on the clean image, never generated.
+- **Asterisk.** The white master sits at the right end of the title's first line, because Mitchell's head fills the usual top-right spot.
+- **References.** Start from a real livestream or podcast frame of each host for expression and head angle, plus the current approved likeness sheets for identity, then generate a new high-resolution image. The frame itself is never the finished art.
+- **Approved image.** `green-set-clean.png` (no title) and `green-set-with-title.png` in the brand folder's `_assets/references/podcast-set/`, kept outside git. Match their wall colour, room and framing. If they are missing, stop and say so.
+- **Why green.** Measured on the test images, skin stands out from this wall about twice as well as from a terracotta wall.
+
+The rules below (12 and 13 November 2026) still apply to likeness, truth, generation, review and ownership. Where they differ from the green set (centred topic person, no title text, no microphones, monochrome look, never using video frames), the green set wins for edited episodes. Livestream thumbnails keep the November layout: hosts at the edges, topic in the middle, no title text. Guest streams and Shorts covers keep their own rules.
 
 - **Hosts.** Both hosts appear as large, tight face close-ups at the far left and right edges, at the same size, turned about three-quarters toward the centre (12 Nov). In the approved 13 Nov finals one host looks toward the centred subject and the other looks at the viewer. Expressive and excited, but not wide open or laughing. No microphones, no headsets.
 - **Topic.** The topic person or subject sits centred between and behind the hosts, big, in studio-portrait or high-contrast greyscale. The background illustrates the topic of the video in colour, kept simple, and fills the frame to the top edge with no empty band.
@@ -39,7 +49,7 @@ The exact six-arm thumbnail signature is always **top-right**, inside the format
 
 Use the supplied red/white SVG master as an editable production layer. A subtle material finish, scene-matched edge light or restrained texture may connect the mark to the artwork; preserve its exact upright silhouette, proportions, base color, safe margins and small-size contrast. Keep it subordinate to the subject. Reserve its space while generating the scene, then composite the actual master; verify a generated preview against that master before final export.
 
-Long-form thumbnails carry no title text (owner, 11 November 2026); the faces and the topic take the space. Keep exact production logos and signatures editable. Inspect the export at feed size for likeness, cropping, contrast and official logo accuracy. Three requested thumbnail variations are hypotheses, not proven winners.
+Edited-episode thumbnails carry a two to four word title on the wall (owner, 29 Dec 2026; replaces the 11 November 2026 no-title rule). Keep exact production logos and signatures editable. Inspect the export at feed size for likeness, cropping, contrast and official logo accuracy. Three requested thumbnail variations are hypotheses, not proven winners.
 
 **Website OG cards:** 1200×630 exports. The approved business card is monochrome “Your idea. We ship it.” The selected show card is host-led “Think AI” with the red bottom-right asterisk and **no top-left show wordmark**. Use stable versioned image URLs in both Open Graph and Twitter metadata. Preserve author/episode-specific metadata where provided.
 

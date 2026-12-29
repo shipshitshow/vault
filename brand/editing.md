@@ -68,6 +68,8 @@ Shorts and recaps (and every other edited video) use one design template (Vincen
 
 ## Recaps and edited videos (16:9)
 
+**One edited episode, no recap (Vincent, 29 Dec 2026).** Each episode gets one edited long-form video, built around one topic that Vincent and Mitchell discuss. There is no separate recap. Wherever this page says "recap", the rule applies to that edited episode.
+
 | Rule | Detail | Decided |
 | --- | --- | --- |
 | Hosts first | The default shot is Vincent left, Mitchell right, a steady 50/50. In screenshare stretches, rebuild the 50/50 from the cam tiles (static crop, no zoom). Hosts on screen at least 80% of the runtime | 11 Nov |
@@ -263,6 +265,7 @@ Nothing in this section is a rule. The [14 Nov editing automation audit](../_adm
 
 ## Change log
 
+- 2026-12-29: one edited long-form video per episode replaces the recap (Vincent). The recap rules now apply to that video; no build value changed.
 - 2026-12-28: story rule added for recaps (Vincent): one question and one step-by-step argument, settled in the edit plan before Gate 1. A matching note for explanations on air is in [show preparation](../production/show-preparation.md). No existing rule or value changed.
 - 2026-12-22: eight edit rules added (Vincent, approved on a card, from a study of an editor's public post and its 22 linked tutorials and breakdowns). Pipeline step 5: assemble the whole piece before polishing the opening, and listen without picture before motion. Motion design: land the action on the word, keep the main element in place, counters finish on the number. Audio: every effect needs a visible hit, vary repeated ticks, put a pause back if removing it changes the meaning. No existing rule or value changed.
 - 2026-12-17 — Applied the shared caption design to native X recaps and recorded the copy, preview and manual scheduling checks from 261215.

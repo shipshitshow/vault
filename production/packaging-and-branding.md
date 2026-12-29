@@ -1,6 +1,6 @@
 # Packaging, branding and broadcast assets
 
-Use the actual source board for an upcoming live, the full transcript for a completed stream, and the final edit for a recap/Short. Model names, prices, outcomes and chapters must be supported by that asset. Title, description, thumbnail and opening should promise the same useful answer.
+Use the actual source board for an upcoming live, the full transcript for a completed stream, and the final edit for an edited episode or Short. Model names, prices, outcomes and chapters must be supported by that asset. Title, description, thumbnail and opening should promise the same useful answer.
 
 ## Metadata and tests
 
