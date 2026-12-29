@@ -50,7 +50,7 @@ If the asterisk hides the subject, move the crop, not the mark.
 
 ## Edited-episode thumbnail
 
-One approved exception to the top-right spot (owner, 29 Dec 2026): on a [green set thumbnail](applications.md#thumbnails-and-social) the white mark, still 96 px on 1280×720, sits at the right end of the title's first line, because Mitchell's head fills the usual spot. The video itself keeps the mark top right.
+On a [green set thumbnail](applications.md#thumbnails-and-social) the white mark is top right, behind Mitchell (owner, 29 Dec 2026): his head and hair overlap it and stay in front. It is 150 px at x1120/y20 on 1280×720, larger and nearer the corner than the table's row, so it still reads with part of it covered. If the head sits differently, move the mark until at least four of its six arms show. The video itself keeps the table's size and position.
 
 ## 16:9 video
 
