@@ -46,7 +46,7 @@ When a segment explains something (Vincent, 28 Dec 2026), the board carries a sh
 5. The strongest objection. A host raises it only if they hold it; otherwise it is read out as the viewer's question.
 6. What the viewer should do or think now, and what is still uncertain.
 
-This also gives the recap a complete argument to cut from. See the story rule in [editing](../brand/editing.md#recaps-and-edited-videos-169).
+This also gives the edited episode a complete argument to cut from. See the story rule in [editing](../brand/editing.md#recaps-and-edited-videos-169).
 
 ## Review the execution
 

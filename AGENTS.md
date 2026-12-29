@@ -8,7 +8,7 @@ Main channel: https://www.youtube.com/@ShipShitShow. Clips: https://www.youtube.
 
 1. [Working rules for agents](production/agent-rules.md): scope, Git and PRs, how to work with Vincent, threads and `/roundup`, models.
 2. [Machines, files and account access](production/machines-and-access.md): the Mac Studio, the `~/content` tree, S3 masters, keys, YouTube, Genfeed, LinkedIn and X routes.
-3. [Editing, captions and broadcast](brand/editing.md): the one rulebook for recaps, Shorts, the shared design template, audio, gates.
+3. [Editing, captions and broadcast](brand/editing.md): the one rulebook for edited episodes, Shorts, the shared design template, audio, gates.
 4. [Publishing copy and release package](production/publishing.md): titles, Reel captions, description, tweet, schedule.
 5. [Brand kit](brand/README.md) and [applications](brand/applications.md): identity, colors, asterisk placement, thumbnails and covers.
 6. [Production handbook](production/index.md): show preparation, packaging, editing handoff, transcript archive.

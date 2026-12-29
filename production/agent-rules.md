@@ -35,7 +35,7 @@ Each rule carries its date. A rule without a date is a default, not a decision. 
 - On a thumbnail or cover review page, show every image at its natural aspect ratio (CSS `aspect-ratio` per format, 16/9 or 9/16, width 100%, height auto, `object-fit: contain`, never fixed heights). Render the page headless at 1440 px and 390 px and check each displayed ratio is within 1% of the natural one before sending the link. Make finals by uniform scale and crop, never a non-uniform resize (13 Nov).
 - Process for new work (2 Dec): validate ONE piece first (one Short, one slice, one chapter), then apply it to the rest, then save the process in the repo or vault so the next episode is fast. Always show test clips before full renders. Do not redesign approved elements; fine-tune only the details he names.
 - Automation goal (3 Dec): episodes processed far more by agents, with every rule locked in the vault. Shows need more radical takes so the Shorts are stronger. Polish the assets a bit more each week, and prefer outside-library, free or AI-made assets over redrawing animation from scratch.
-- Every recap and Shorts batch follows the gates in [brand/editing.md](../brand/editing.md#pipeline-and-gates). Send a plan with candidate takes and source ranges, and one layout example, before a batch is cut.
+- Every edited episode and Shorts batch follows the gates in [brand/editing.md](../brand/editing.md#pipeline-and-gates). Send a plan with candidate takes and source ranges, and one layout example, before a batch is cut.
 
 ## Publishing and live writes
 
@@ -45,7 +45,7 @@ Each rule carries its date. A rule without a date is a default, not a decision. 
 
 ## Threads, sessions and status
 
-- One thread per area: one Shorts thread per episode, one recap thread, one thumbnail thread. Never split an area across parallel threads. Resolve a thread when its work is done (12 Nov, 2 Dec). Editing stays in the show project; there is no separate editing project (2 Dec).
+- One thread per area: one Shorts thread per episode, one edited-episode thread, one thumbnail thread. Never split an area across parallel threads. Resolve a thread when its work is done (12 Nov, 2 Dec). Editing stays in the show project; there is no separate editing project (2 Dec).
 - One thread per stream for pre-stream work: "<Guest> stream: Pre-stream" holds all of a livestream's preparation (17 Nov).
 - Thread and session titles are "Area: Topic", one to three words each side, no verbs, no issue or PR numbers. Area is the customer, product area or partner. Refactoring threads are "components: X". Examples: "Admin: Activities", "Release: 0.2.29", "Audit: Handoff".
 - `/roundup`, "roundup" or "status" in the main chat: the coordinator answers in the main chat itself and starts no thread. It reads the live thread list first, never from memory or earlier replies. One line for every unresolved thread, idle ones included, none omitted and none resolved: thread link · status (waiting on Vincent | working | waiting on CI | idle) · what it is waiting on or just did, 15 words at most. Waiting on Vincent first. Leave out threads titled `/roundup`. No intro, no outro. A thread Vincent started with `/roundup` posts the list in the main chat, leaves itself out, then resolves itself.
@@ -58,6 +58,7 @@ Each rule carries its date. A rule without a date is a default, not a decision. 
 
 ## Change log
 
+- 2026-12-29: "recap" became "edited episode" (Vincent): one edited long-form video per episode.
 - 2026-12-17 — Vincent can approve a proposed production or YouTube change once by card or reply. No special wording is required.
 - 2026-12-10: settings audit against the project memory (Vincent, via the coordinator). "Studio offline" now needs a fresh check first, matching the ops note; added the live-Genfeed-data rule that sat only in project memory (8 Dec).
 - 2026-12-08: Claude memory notes now live in [memory/](../memory/README.md); agents read them after these rules (Vincent, via the coordinator).
